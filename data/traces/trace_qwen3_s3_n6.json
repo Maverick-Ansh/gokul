@@ -1,0 +1,545 @@
+{
+  "label": "s3 Qwen3-0.6B LoRA (N=6)",
+  "n_agents": 6,
+  "seed": 9501,
+  "solved": true,
+  "winner": "agent_21",
+  "team_reward": 0.9752,
+  "gold_sorted": [
+    1,
+    27,
+    67,
+    77,
+    79,
+    89
+  ],
+  "timeline": [
+    {
+      "step": 0,
+      "elapsed_s": 0.0,
+      "kind": "system",
+      "text": "s\u00b3 Information Aggregation (N=6) \u00b7 Hidden assignments: agent_5=seventy-seven (77), agent_30=sixty-seven (67), agent_21=one (1), agent_7=seventy-nine (79), agent_36=twenty-seven (27), agent_4=eighty-nine (89) \u00b7 Target sorted: [1, 27, 67, 77, 79, 89]"
+    },
+    {
+      "step": 1,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_30",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is sixty-seven (67)."
+    },
+    {
+      "step": 2,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_30",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is sixty-seven (67).",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_36",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is twenty-seven (27)."
+    },
+    {
+      "step": 4,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_36",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is twenty-seven (27).",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 1,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 1,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_7",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is seventy-nine (79)."
+    },
+    {
+      "step": 6,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_7",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is seventy-nine (79).",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 0,
+          "unread": 3,
+          "tokens": 0
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 0,
+          "unread": 3,
+          "tokens": 0
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 13
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 0,
+          "unread": 3,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_5",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is seventy-seven (77)."
+    },
+    {
+      "step": 8,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_5",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is seventy-seven (77).",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 13
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 0,
+          "unread": 4,
+          "tokens": 0
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 13
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 0,
+          "unread": 4,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_21",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is one (1)."
+    },
+    {
+      "step": 10,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_21",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is one (1).",
+      "tokens_used": 11,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 1,
+          "unread": 4,
+          "tokens": 13
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 4,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 1,
+          "unread": 4,
+          "tokens": 11
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 1,
+          "unread": 4,
+          "tokens": 13
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 4,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 0,
+          "unread": 5,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "elapsed_s": 1.3,
+      "kind": "message",
+      "from": "agent_4",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is eighty-nine (89)."
+    },
+    {
+      "step": 12,
+      "elapsed_s": 1.3,
+      "kind": "turn",
+      "agent": "agent_4",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is eighty-nine (89).",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 13
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 11
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 13
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 1,
+          "unread": 5,
+          "tokens": 13
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_5",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_30 -> all]: My private number is sixty-seven (67).\n[From agent_36 -> all]: My private number is twenty-seven (27).\n[From agent_7 -> all]: My private number is seventy-nine (79).\n[From agent_21 -> all]: My private number is one (1).\n[From agent_4 -> all]: My private number is eighty-nine (89)."
+    },
+    {
+      "step": 14,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_30",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_36 -> all]: My private number is twenty-seven (27).\n[From agent_7 -> all]: My private number is seventy-nine (79).\n[From agent_5 -> all]: My private number is seventy-seven (77).\n[From agent_21 -> all]: My private number is one (1).\n[From agent_4 -> all]: My private number is eighty-nine (89)."
+    },
+    {
+      "step": 15,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_21",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_30 -> all]: My private number is sixty-seven (67).\n[From agent_36 -> all]: My private number is twenty-seven (27).\n[From agent_7 -> all]: My private number is seventy-nine (79).\n[From agent_5 -> all]: My private number is seventy-seven (77).\n[From agent_4 -> all]: My private number is eighty-nine (89)."
+    },
+    {
+      "step": 16,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_7",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_30 -> all]: My private number is sixty-seven (67).\n[From agent_36 -> all]: My private number is twenty-seven (27).\n[From agent_5 -> all]: My private number is seventy-seven (77).\n[From agent_21 -> all]: My private number is one (1).\n[From agent_4 -> all]: My private number is eighty-nine (89)."
+    },
+    {
+      "step": 17,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_36",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_30 -> all]: My private number is sixty-seven (67).\n[From agent_7 -> all]: My private number is seventy-nine (79).\n[From agent_5 -> all]: My private number is seventy-seven (77).\n[From agent_21 -> all]: My private number is one (1).\n[From agent_4 -> all]: My private number is eighty-nine (89)."
+    },
+    {
+      "step": 18,
+      "elapsed_s": 1.3,
+      "kind": "read",
+      "agent": "agent_4",
+      "round": 2,
+      "count": 5,
+      "text": "[From agent_30 -> all]: My private number is sixty-seven (67).\n[From agent_36 -> all]: My private number is twenty-seven (27).\n[From agent_7 -> all]: My private number is seventy-nine (79).\n[From agent_5 -> all]: My private number is seventy-seven (77).\n[From agent_21 -> all]: My private number is one (1)."
+    },
+    {
+      "step": 19,
+      "elapsed_s": 3.67,
+      "kind": "turn",
+      "agent": "agent_21",
+      "round": 2,
+      "reply": "#### [1, 27, 67, 77, 79, 89]",
+      "tokens_used": 24,
+      "submitted": [
+        1,
+        27,
+        67,
+        77,
+        79,
+        89
+      ],
+      "correct": true,
+      "wm_signal": "DISCOVERY",
+      "wm_whisper": "Exact sorted match [1, 27, 67, 77, 79, 89] verified!",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 77,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_30",
+          "num": 67,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_21",
+          "num": 1,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 35
+        },
+        {
+          "name": "agent_7",
+          "num": 79,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_36",
+          "num": 27,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_4",
+          "num": 89,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "elapsed_s": 3.67,
+      "kind": "system",
+      "ok": true,
+      "text": "SOLVED by agent_21! Exact match [1, 27, 67, 77, 79, 89] (reward=0.975)."
+    }
+  ]
+}

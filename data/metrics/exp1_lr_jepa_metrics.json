@@ -1,0 +1,506 @@
+{
+  "experiment": "lr_jepa_suite_v2",
+  "device": "Tesla T4",
+  "total_time_s": 522.0,
+  "training_logs": {
+    "lr_jepa_fsa": [
+      {
+        "step": 1,
+        "loss": 4.9216,
+        "pred": 0.2696,
+        "sigreg": 0.9591,
+        "td": 0.1045,
+        "hind": 1.8375,
+        "elapsed_s": 1.9
+      },
+      {
+        "step": 100,
+        "loss": 4.5893,
+        "pred": 0.0994,
+        "sigreg": 0.7991,
+        "td": 0.1826,
+        "hind": 2.0244,
+        "elapsed_s": 30.8
+      },
+      {
+        "step": 200,
+        "loss": 1.9415,
+        "pred": 0.1457,
+        "sigreg": 0.28,
+        "td": 0.0641,
+        "hind": 0.7658,
+        "elapsed_s": 60.8
+      },
+      {
+        "step": 300,
+        "loss": 2.2779,
+        "pred": 0.1461,
+        "sigreg": 0.2965,
+        "td": 0.0721,
+        "hind": 0.667,
+        "elapsed_s": 89.5
+      },
+      {
+        "step": 400,
+        "loss": 1.7397,
+        "pred": 0.0629,
+        "sigreg": 0.4386,
+        "td": 0.028,
+        "hind": 0.6668,
+        "elapsed_s": 119.4
+      },
+      {
+        "step": 500,
+        "loss": 1.4922,
+        "pred": 0.0698,
+        "sigreg": 0.2382,
+        "td": 0.0512,
+        "hind": 0.4073,
+        "elapsed_s": 151.5
+      },
+      {
+        "step": 600,
+        "loss": 1.225,
+        "pred": 0.0509,
+        "sigreg": 0.1872,
+        "td": 0.135,
+        "hind": 0.6114,
+        "elapsed_s": 182.6
+      },
+      {
+        "step": 700,
+        "loss": 1.6144,
+        "pred": 0.043,
+        "sigreg": 0.3232,
+        "td": 0.0682,
+        "hind": 0.5018,
+        "elapsed_s": 212.6
+      },
+      {
+        "step": 800,
+        "loss": 1.0864,
+        "pred": 0.0288,
+        "sigreg": 0.1552,
+        "td": 0.1007,
+        "hind": 0.568,
+        "elapsed_s": 242.3
+      }
+    ],
+    "lr_jepa_no_sigreg": [
+      {
+        "step": 1,
+        "loss": 3.9625,
+        "pred": 0.2696,
+        "sigreg": 0.0,
+        "td": 0.1045,
+        "hind": 1.8375,
+        "elapsed_s": 0.2
+      },
+      {
+        "step": 100,
+        "loss": 3.3693,
+        "pred": 0.0034,
+        "sigreg": 0.0,
+        "td": 0.1145,
+        "hind": 1.8073,
+        "elapsed_s": 31.4
+      },
+      {
+        "step": 200,
+        "loss": 1.1118,
+        "pred": 0.0271,
+        "sigreg": 0.0,
+        "td": 0.0585,
+        "hind": 0.7035,
+        "elapsed_s": 61.7
+      },
+      {
+        "step": 300,
+        "loss": 1.2759,
+        "pred": 0.0187,
+        "sigreg": 0.0,
+        "td": 0.1471,
+        "hind": 0.7696,
+        "elapsed_s": 81.9
+      },
+      {
+        "step": 400,
+        "loss": 0.8267,
+        "pred": 0.0227,
+        "sigreg": 0.0,
+        "td": 0.0584,
+        "hind": 0.5164,
+        "elapsed_s": 103.4
+      },
+      {
+        "step": 500,
+        "loss": 0.6279,
+        "pred": 0.0163,
+        "sigreg": 0.0,
+        "td": 0.0475,
+        "hind": 0.3759,
+        "elapsed_s": 124.4
+      }
+    ],
+    "baseline_lm_fsa": [
+      {
+        "step": 1,
+        "ce_loss": 6.3719,
+        "elapsed_s": 0.0
+      },
+      {
+        "step": 200,
+        "ce_loss": 2.4796,
+        "elapsed_s": 4.2
+      },
+      {
+        "step": 400,
+        "ce_loss": 1.7526,
+        "elapsed_s": 8.5
+      },
+      {
+        "step": 600,
+        "ce_loss": 1.5093,
+        "elapsed_s": 13.6
+      },
+      {
+        "step": 800,
+        "ce_loss": 1.2385,
+        "elapsed_s": 17.8
+      }
+    ],
+    "maze_jepa": [
+      {
+        "step": 1,
+        "loss": 8.2802,
+        "pred": 0.0069,
+        "sigreg": 0.4109,
+        "energy": 16.1356,
+        "elapsed_s": 0.0
+      },
+      {
+        "step": 200,
+        "loss": 3.6005,
+        "pred": 0.0446,
+        "sigreg": 0.3265,
+        "energy": 6.7852,
+        "elapsed_s": 4.7
+      },
+      {
+        "step": 400,
+        "loss": 3.269,
+        "pred": 0.0349,
+        "sigreg": 0.2155,
+        "energy": 6.2528,
+        "elapsed_s": 7.9
+      },
+      {
+        "step": 600,
+        "loss": 2.6028,
+        "pred": 0.0329,
+        "sigreg": 0.1903,
+        "energy": 4.9495,
+        "elapsed_s": 11.1
+      },
+      {
+        "step": 800,
+        "loss": 2.8562,
+        "pred": 0.0316,
+        "sigreg": 0.1864,
+        "energy": 5.4628,
+        "elapsed_s": 14.4
+      }
+    ]
+  },
+  "fsa_eval": {
+    "id_4_7": {
+      "lr_jepa_td_d2": {
+        "acc_b1": 0.033,
+        "acc_b125": 0.1,
+        "acc_b15": 0.233,
+        "mean_overshoot": 1.776,
+        "true_successor_closest": 0.66,
+        "mean_pred_l1": 0.191
+      },
+      "baseline_lm": {
+        "acc_b1": 0.4,
+        "acc_b125": 0.533,
+        "acc_b15": 0.667,
+        "mean_overshoot": 1.386,
+        "true_successor_closest": 0.0,
+        "mean_pred_l1": 0.0
+      },
+      "random": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.033,
+        "acc_b15": 0.033,
+        "mean_overshoot": 2.239,
+        "true_successor_closest": 0.0,
+        "mean_pred_l1": 0.0
+      }
+    },
+    "ood_8_12": {
+      "lr_jepa_td_d1": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.157,
+        "true_successor_closest": 0.7,
+        "mean_pred_l1": 0.1904
+      },
+      "lr_jepa_td_d2": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.144,
+        "true_successor_closest": 0.62,
+        "mean_pred_l1": 0.1975
+      },
+      "lr_jepa_goal_dist": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.302,
+        "true_successor_closest": 0.584,
+        "mean_pred_l1": 0.2063
+      },
+      "lr_jepa_no_sigreg": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.301,
+        "true_successor_closest": 0.459,
+        "mean_pred_l1": 0.1121
+      },
+      "baseline_lm": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.413,
+        "true_successor_closest": 0.0,
+        "mean_pred_l1": 0.0
+      },
+      "random": {
+        "acc_b1": 0.0,
+        "acc_b125": 0.0,
+        "acc_b15": 0.0,
+        "mean_overshoot": 2.387,
+        "true_successor_closest": 0.0,
+        "mean_pred_l1": 0.0
+      }
+    }
+  },
+  "continuation_selection": {
+    "num_candidates": 16,
+    "num_problems": 80,
+    "lr_jepa_top1": 0.45,
+    "lr_jepa_dist_ratio": 0.279,
+    "baseline_lm_top1": 0.75,
+    "baseline_lm_dist_ratio": 0.373,
+    "random_top1": 0.062,
+    "examples": [
+      {
+        "id": 0,
+        "context_tail": "c1_west . c1_cedar & c1_west -> c2_saffron . c2_saffron & c1_cedar -> c2_silver . c2_saffron & c2_silver -> c3_saffron .",
+        "jepa_correct": false,
+        "lm_correct": true,
+        "top5": [
+          {
+            "text": "c3_saffron & c3_mist -> c4_east .",
+            "dist": 0.1712,
+            "is_target": false,
+            "lm_logp": -1.981
+          },
+          {
+            "text": "c4_cedar & c3_mist -> c3_lotus .",
+            "dist": 0.1754,
+            "is_target": false,
+            "lm_logp": -3.678
+          },
+          {
+            "text": "c3_cedar & c2_silver -> c2_lotus .",
+            "dist": 0.1936,
+            "is_target": false,
+            "lm_logp": -3.106
+          },
+          {
+            "text": "c3_saffron & c2_saffron -> c3_lotus .",
+            "dist": 0.2025,
+            "is_target": false,
+            "lm_logp": -0.657
+          },
+          {
+            "text": "c3_saffron & c2_saffron -> c3_mist .",
+            "dist": 0.2029,
+            "is_target": true,
+            "lm_logp": -0.243
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "context_tail": "> c1_flame . c1_flame & c0_gold -> c1_saffron . c1_flame & c1_saffron -> c2_juniper . c2_juniper & c1_flame -> c2_jade .",
+        "jepa_correct": false,
+        "lm_correct": true,
+        "top5": [
+          {
+            "text": "c6_mist & c5_olive -> c5_lotus .",
+            "dist": 0.1692,
+            "is_target": false,
+            "lm_logp": -3.422
+          },
+          {
+            "text": "c3_saffron & c3_flame -> c4_juniper .",
+            "dist": 0.1777,
+            "is_target": false,
+            "lm_logp": -2.321
+          },
+          {
+            "text": "c2_juniper & c2_jade -> c3_saffron .",
+            "dist": 0.1991,
+            "is_target": true,
+            "lm_logp": -0.177
+          },
+          {
+            "text": "c4_pearl & c3_flame -> c3_juniper .",
+            "dist": 0.2187,
+            "is_target": false,
+            "lm_logp": -3.424
+          },
+          {
+            "text": "c7_olive & c7_wind -> c8_flame .",
+            "dist": 0.2312,
+            "is_target": false,
+            "lm_logp": -5.782
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "context_tail": "_east -> c1_mist . <sep> c0_east & c0_dusk -> c1_cedar . c1_cedar & c0_east -> c1_mist . c1_cedar & c1_mist -> c2_dusk .",
+        "jepa_correct": true,
+        "lm_correct": true,
+        "top5": [
+          {
+            "text": "c2_dusk & c1_cedar -> c2_moon .",
+            "dist": 0.1261,
+            "is_target": true,
+            "lm_logp": -0.24
+          },
+          {
+            "text": "c1_cedar & c1_mist -> c2_saffron .",
+            "dist": 0.1909,
+            "is_target": false,
+            "lm_logp": -2.273
+          },
+          {
+            "text": "c1_cedar & c1_mist -> c2_dusk .",
+            "dist": 0.2105,
+            "is_target": false,
+            "lm_logp": -1.825
+          },
+          {
+            "text": "c6_indigo & c5_flame -> c5_dusk .",
+            "dist": 0.2105,
+            "is_target": false,
+            "lm_logp": -2.874
+          },
+          {
+            "text": "c2_dusk & c2_moon -> c3_mist .",
+            "dist": 0.4123,
+            "is_target": false,
+            "lm_logp": -1.564
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "context_tail": "& c0_juniper -> c1_gold . c1_mist & c1_gold -> c2_wind . c2_wind & c1_mist -> c2_pearl . c2_wind & c2_pearl -> c3_west .",
+        "jepa_correct": true,
+        "lm_correct": true,
+        "top5": [
+          {
+            "text": "c3_west & c2_wind -> c3_indigo .",
+            "dist": 0.2295,
+            "is_target": true,
+            "lm_logp": -0.131
+          },
+          {
+            "text": "c3_dawn & c2_pearl -> c2_mist .",
+            "dist": 0.2435,
+            "is_target": false,
+            "lm_logp": -3.049
+          },
+          {
+            "text": "c2_wind & c1_mist -> c2_mist .",
+            "dist": 0.3765,
+            "is_target": false,
+            "lm_logp": -3.065
+          },
+          {
+            "text": "c2_wind & c1_mist -> c2_pearl .",
+            "dist": 0.3778,
+            "is_target": false,
+            "lm_logp": -2.061
+          },
+          {
+            "text": "c3_west & c3_indigo -> c4_river .",
+            "dist": 0.3838,
+            "is_target": false,
+            "lm_logp": -1.773
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "context_tail": "c1_wind -> c2_silver . c2_east & c2_silver -> c3_north . c3_north & c2_east -> c3_jade . c3_north & c3_jade -> c4_dusk .",
+        "jepa_correct": false,
+        "lm_correct": false,
+        "top5": [
+          {
+            "text": "c4_dusk & c3_north -> c4_west .",
+            "dist": 0.1999,
+            "is_target": false,
+            "lm_logp": -0.93
+          },
+          {
+            "text": "c4_dusk & c3_north -> c4_stone .",
+            "dist": 0.2004,
+            "is_target": true,
+            "lm_logp": -0.936
+          },
+          {
+            "text": "c4_dusk & c4_stone -> c5_wind .",
+            "dist": 0.202,
+            "is_target": false,
+            "lm_logp": -2.374
+          },
+          {
+            "text": "c4_cedar & c3_jade -> c3_moon .",
+            "dist": 0.2124,
+            "is_target": false,
+            "lm_logp": -3.112
+          },
+          {
+            "text": "c5_gold & c4_stone -> c4_west .",
+            "dist": 0.2142,
+            "is_target": false,
+            "lm_logp": -3.171
+          }
+        ]
+      }
+    ]
+  },
+  "maze_summary": {
+    "seed_2027": {
+      "solved": true,
+      "steps": 45,
+      "shortest": 21
+    },
+    "seed_4096": {
+      "solved": true,
+      "steps": 66,
+      "shortest": 30
+    }
+  }
+}

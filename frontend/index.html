@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-paper="night">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gokul</title>
+  <link rel="preload" href="/assets/iAWriterQuattroS-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>document.documentElement.dataset.paper = localStorage.gokul_paper || "night";</script>
+</head>
+<body>
+  <!-- Left Sidebar: Saved Runs, Sessions & Hardware -->
+  <nav id="side" aria-label="Runs">
+    <div class="top">
+      <h1 id="brandHome" title="New task">Gokul</h1>
+      <button id="btnNew">New</button>
+    </div>
+
+    <div id="runs"></div>
+
+    <div class="foot">
+      <div class="foot-links">
+        <button id="btnBench">Paper Benchmarks</button>
+        <a href="/download/gokul.apk" style="margin-left:12px;color:var(--accent);font-size:12px;text-decoration:underline;text-underline-offset:3px;">Android APK</a>
+      </div>
+      <div id="papers" role="group" aria-label="Paper">
+        <button data-p="night">Night</button>
+        <button data-p="white">White</button>
+        <button data-p="sepia">Sepia</button>
+      </div>
+      <p id="where">Reaching Tesla T4…</p>
+    </div>
+  </nav>
+
+  <!-- Center Stage: Ask / Film / Benchmarks -->
+  <main id="stage">
+    <!-- 1. ASK / NEW WORK SCREEN -->
+    <section id="ask">
+      <form id="askForm">
+        <textarea id="taskInput" rows="1" placeholder="What should Gokul do?" aria-label="Task"></textarea>
+
+        <div id="modes" role="radiogroup" aria-label="Mode">
+          <button type="button" role="radio" data-m="swarm" aria-checked="true">Swarm (s³)</button>
+          <button type="button" role="radio" data-m="wm_solo" aria-checked="false">WM-Guided</button>
+          <button type="button" role="radio" data-m="s3_agg" aria-checked="false">s³ Aggregation</button>
+          <button type="button" role="radio" data-m="s3_maze" aria-checked="false">s³ Maze</button>
+          <span id="modeHint">Agents talk asynchronously on T4 and divide the work.</span>
+        </div>
+
+        <div id="roster"></div>
+
+        <div id="opts">
+          <label><input type="checkbox" id="optThink" checked /> Think before acting</label>
+          <label><input type="checkbox" id="optWm" checked /> LR-JEPA subconscious (rank &amp; verify)</label>
+          <label><input type="checkbox" id="optComm" checked /> Async peer messaging</label>
+        </div>
+
+        <div id="go">
+          <button class="main" type="submit" id="btnBegin">Begin</button>
+          <span id="askErr" role="alert"></span>
+        </div>
+      </form>
+
+      <div id="ready">
+        <h2>Or start a paper reproduction or task on Tesla T4.</h2>
+        <div id="readyList"></div>
+      </div>
+    </section>
+
+    <!-- 2. LIVE & REPLAY FILM SCREEN -->
+    <section id="film" hidden>
+      <header id="head">
+        <h2 id="filmTitle"></h2>
+        <div id="views" role="tablist">
+          <button role="tab" data-v="story" aria-selected="true">Story</button>
+          <button role="tab" data-v="timeline" aria-selected="false">Timeline</button>
+          <button role="tab" data-v="comms" aria-selected="false">Comms</button>
+          <button role="tab" data-v="wm" aria-selected="false">World Model</button>
+        </div>
+        <div id="headActions">
+          <button id="btnSave" title="Save / pin run in sidebar">Save</button>
+          <button id="btnExport" title="Download full NDJSON log">Export</button>
+          <button id="btnZen" title="Zen mode (Z)">Zen</button>
+        </div>
+      </header>
+
+      <div id="body">
+        <div id="cols"></div>
+        <div id="sheet" hidden></div>
+      </div>
+
+      <!-- Direct Conversation Bar: talk to the agents or give follow-up work -->
+      <form id="say">
+        <select id="sayTarget" aria-label="Recipient"></select>
+        <input id="sayText" placeholder="Talk to the agents or give follow-up work…" autocomplete="off" />
+        <button type="submit" id="btnSay">Send</button>
+      </form>
+    </section>
+
+    <!-- 3. PAPER BENCHMARKS SCREEN -->
+    <section id="bench" hidden>
+      <header id="benchHead">
+        <h2>Tesla T4 Paper Reproductions</h2>
+        <button id="btnBackFromBench">Back</button>
+      </header>
+      <div id="benchBody"></div>
+    </section>
+  </main>
+
+  <!-- Right Inspector: Subconscious World Model & Token Alternatives -->
+  <aside id="mind" aria-label="World model and mind" hidden>
+    <section>
+      <h3>Subconscious · LR-JEPA <span id="wmSig"></span></h3>
+      <p id="wmWhisper" class="mind-prose">Select any turn or word to inspect LR-JEPA’s latent prediction.</p>
+    </section>
+
+    <section>
+      <h3>Ranked continuations</h3>
+      <div id="wmCands"></div>
+    </section>
+
+    <section>
+      <h3>What it could have said</h3>
+      <div id="tokAlts"></div>
+    </section>
+
+    <section>
+      <h3>Verification &amp; telemetry</h3>
+      <div id="wmVerif" class="mind-meta"></div>
+    </section>
+  </aside>
+
+  <!-- Bottom Timeline Scrubber Reel -->
+  <footer id="time" hidden>
+    <button id="btnPlay">Play</button>
+    <button id="btnBack5" title="Jump back 5 steps">−5</button>
+    <div id="reel" role="slider" tabindex="0" aria-label="Replay position">
+      <canvas id="reelCanvas"></canvas>
+      <output id="reelTip" hidden></output>
+    </div>
+    <button id="btnFwd5" title="Jump ahead 5 steps">+5</button>
+    <span id="stepCount">0 / 0</span>
+    <button id="btnSpeed">1x</button>
+    <button id="btnLive" class="on">Live</button>
+    <button id="btnStop">Stop</button>
+  </footer>
+
+  <button id="zenExit" hidden>Exit Zen (Z)</button>
+  <div id="toast" role="status" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

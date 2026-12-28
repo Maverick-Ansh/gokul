@@ -1,0 +1,368 @@
+{
+  "label": "Base Qwen3-0.6B (N=4)",
+  "n_agents": 4,
+  "seed": 9001,
+  "solved": true,
+  "winner": "agent_39",
+  "team_reward": 0.9717,
+  "gold_sorted": [
+    33,
+    73,
+    73,
+    78
+  ],
+  "timeline": [
+    {
+      "step": 0,
+      "elapsed_s": 0.0,
+      "kind": "system",
+      "text": "s\u00b3 Information Aggregation (N=4) \u00b7 Hidden assignments: agent_5=seventy-three (73), agent_39=thirty-three (33), agent_33=seventy-three (73), agent_9=seventy-eight (78) \u00b7 Target sorted: [33, 73, 73, 78]"
+    },
+    {
+      "step": 1,
+      "elapsed_s": 2.04,
+      "kind": "message",
+      "from": "agent_39",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is thirty-three (33)"
+    },
+    {
+      "step": 2,
+      "elapsed_s": 2.04,
+      "kind": "turn",
+      "agent": "agent_39",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is thirty-three (33)",
+      "tokens_used": 13,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 0,
+          "unread": 1,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "elapsed_s": 2.04,
+      "kind": "message",
+      "from": "agent_5",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is 73."
+    },
+    {
+      "step": 4,
+      "elapsed_s": 2.04,
+      "kind": "turn",
+      "agent": "agent_5",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is 73.",
+      "tokens_used": 11,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 1,
+          "unread": 1,
+          "tokens": 11
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 1,
+          "tokens": 13
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 0,
+          "unread": 2,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "elapsed_s": 2.04,
+      "kind": "message",
+      "from": "agent_33",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is 73."
+    },
+    {
+      "step": 6,
+      "elapsed_s": 2.04,
+      "kind": "turn",
+      "agent": "agent_33",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is 73.",
+      "tokens_used": 11,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 11
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 13
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 1,
+          "unread": 2,
+          "tokens": 11
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 0,
+          "unread": 3,
+          "tokens": 0
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "elapsed_s": 2.04,
+      "kind": "message",
+      "from": "agent_9",
+      "to": "all",
+      "round": 1,
+      "text": "My private number is 78."
+    },
+    {
+      "step": 8,
+      "elapsed_s": 2.04,
+      "kind": "turn",
+      "agent": "agent_9",
+      "round": 1,
+      "reply": "MESSAGE(all): My private number is 78.",
+      "tokens_used": 11,
+      "submitted": null,
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "Broadcast shared cleanly in round 1; latent progress advancing toward full aggregation.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 11
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 13
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 11
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 1,
+          "unread": 3,
+          "tokens": 11
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "elapsed_s": 2.04,
+      "kind": "read",
+      "agent": "agent_5",
+      "round": 2,
+      "count": 3,
+      "text": "[From agent_39 -> all]: My private number is thirty-three (33)\n[From agent_33 -> all]: My private number is 73.\n[From agent_9 -> all]: My private number is 78."
+    },
+    {
+      "step": 10,
+      "elapsed_s": 2.04,
+      "kind": "read",
+      "agent": "agent_39",
+      "round": 2,
+      "count": 3,
+      "text": "[From agent_5 -> all]: My private number is 73.\n[From agent_33 -> all]: My private number is 73.\n[From agent_9 -> all]: My private number is 78."
+    },
+    {
+      "step": 11,
+      "elapsed_s": 2.04,
+      "kind": "read",
+      "agent": "agent_33",
+      "round": 2,
+      "count": 3,
+      "text": "[From agent_39 -> all]: My private number is thirty-three (33)\n[From agent_5 -> all]: My private number is 73.\n[From agent_9 -> all]: My private number is 78."
+    },
+    {
+      "step": 12,
+      "elapsed_s": 2.04,
+      "kind": "read",
+      "agent": "agent_9",
+      "round": 2,
+      "count": 3,
+      "text": "[From agent_39 -> all]: My private number is thirty-three (33)\n[From agent_5 -> all]: My private number is 73.\n[From agent_33 -> all]: My private number is 73."
+    },
+    {
+      "step": 13,
+      "elapsed_s": 3.64,
+      "kind": "turn",
+      "agent": "agent_5",
+      "round": 2,
+      "reply": "#### [73, 33, 78]",
+      "tokens_used": 13,
+      "submitted": [
+        73,
+        33,
+        78
+      ],
+      "correct": false,
+      "wm_signal": "PROCEED",
+      "wm_whisper": "No broadcast or valid #### list emitted; subconscious nudges sharing 73 cleanly.",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 24
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 13
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 11
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 11
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "elapsed_s": 3.64,
+      "kind": "turn",
+      "agent": "agent_39",
+      "round": 2,
+      "reply": "#### [33, 73, 73, 78]",
+      "tokens_used": 17,
+      "submitted": [
+        33,
+        73,
+        73,
+        78
+      ],
+      "correct": true,
+      "wm_signal": "DISCOVERY",
+      "wm_whisper": "Exact sorted match [33, 73, 73, 78] verified!",
+      "agents_snapshot": [
+        {
+          "name": "agent_5",
+          "num": 73,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 24
+        },
+        {
+          "name": "agent_39",
+          "num": 33,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 30
+        },
+        {
+          "name": "agent_33",
+          "num": 73,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 11
+        },
+        {
+          "name": "agent_9",
+          "num": 78,
+          "sent": 1,
+          "unread": 0,
+          "tokens": 11
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "elapsed_s": 3.64,
+      "kind": "system",
+      "ok": true,
+      "text": "SOLVED by agent_39! Exact match [33, 73, 73, 78] (reward=0.972)."
+    }
+  ]
+}

@@ -1,0 +1,4504 @@
+{
+  "env_type": "s3_swarm_tree",
+  "label": "Gokul Hybrid WM + s3 Swarm (N=4)",
+  "n_agents": 4,
+  "use_wm": true,
+  "solved": true,
+  "team_reward": 0.908,
+  "room_overlap": 0.259,
+  "total_messages": 6,
+  "total_ticks": 56,
+  "tree": {
+    "seed": 70005,
+    "depth": 3,
+    "branching": 3,
+    "corridor_len": 2,
+    "num_rooms": 79,
+    "root": 0,
+    "exit_id": 8,
+    "exit_top_branch": 0,
+    "nodes": [
+      {
+        "id": 0,
+        "name": "R3752",
+        "x": 0.5,
+        "y": 0.5,
+        "depth": 0,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": -1
+      },
+      {
+        "id": 1,
+        "name": "R7912",
+        "x": 0.5635,
+        "y": 0.4633,
+        "depth": 1,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 2,
+        "name": "R6117",
+        "x": 0.627,
+        "y": 0.4267,
+        "depth": 2,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 3,
+        "name": "R9370",
+        "x": 0.5752,
+        "y": 0.2933,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 4,
+        "name": "R5566",
+        "x": 0.6003,
+        "y": 0.2244,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 5,
+        "name": "R4818",
+        "x": 0.5426,
+        "y": 0.1358,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 6,
+        "name": "R4643",
+        "x": 0.5511,
+        "y": 0.063,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 7,
+        "name": "R3243",
+        "x": 0.6254,
+        "y": 0.1554,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 8,
+        "name": "R1162",
+        "x": 0.6505,
+        "y": 0.0865,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": true,
+        "top_branch": 0
+      },
+      {
+        "id": 9,
+        "name": "R7932",
+        "x": 0.7015,
+        "y": 0.1937,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 10,
+        "name": "R6964",
+        "x": 0.7418,
+        "y": 0.1324,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 11,
+        "name": "R8499",
+        "x": 0.6905,
+        "y": 0.39,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 12,
+        "name": "R2376",
+        "x": 0.754,
+        "y": 0.3533,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 13,
+        "name": "R6808",
+        "x": 0.7667,
+        "y": 0.2484,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 14,
+        "name": "R6779",
+        "x": 0.82,
+        "y": 0.1981,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 15,
+        "name": "R3553",
+        "x": 0.8175,
+        "y": 0.3167,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 16,
+        "name": "R5508",
+        "x": 0.8811,
+        "y": 0.28,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 17,
+        "name": "R1444",
+        "x": 0.8513,
+        "y": 0.3948,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 18,
+        "name": "R4463",
+        "x": 0.9215,
+        "y": 0.3738,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 19,
+        "name": "R2324",
+        "x": 0.7167,
+        "y": 0.5382,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 20,
+        "name": "R8940",
+        "x": 0.7889,
+        "y": 0.5509,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 21,
+        "name": "R1420",
+        "x": 0.866,
+        "y": 0.4787,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 22,
+        "name": "R9079",
+        "x": 0.9393,
+        "y": 0.4744,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 23,
+        "name": "R3087",
+        "x": 0.8611,
+        "y": 0.5637,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 24,
+        "name": "R5156",
+        "x": 0.9333,
+        "y": 0.5764,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 25,
+        "name": "R1785",
+        "x": 0.8367,
+        "y": 0.6452,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 26,
+        "name": "R6316",
+        "x": 0.904,
+        "y": 0.6743,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 0
+      },
+      {
+        "id": 27,
+        "name": "R6407",
+        "x": 0.5,
+        "y": 0.5733,
+        "depth": 1,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 28,
+        "name": "R1353",
+        "x": 0.5,
+        "y": 0.6467,
+        "depth": 2,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 29,
+        "name": "R1054",
+        "x": 0.6414,
+        "y": 0.6685,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 30,
+        "name": "R1442",
+        "x": 0.6886,
+        "y": 0.7247,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 31,
+        "name": "R4273",
+        "x": 0.7941,
+        "y": 0.719,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 32,
+        "name": "R1125",
+        "x": 0.8529,
+        "y": 0.7627,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 33,
+        "name": "R2474",
+        "x": 0.7357,
+        "y": 0.7809,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 34,
+        "name": "R5753",
+        "x": 0.7828,
+        "y": 0.8371,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 35,
+        "name": "R1340",
+        "x": 0.6646,
+        "y": 0.8277,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 36,
+        "name": "R4465",
+        "x": 0.6975,
+        "y": 0.8932,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 37,
+        "name": "R5606",
+        "x": 0.5,
+        "y": 0.72,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 38,
+        "name": "R9591",
+        "x": 0.5,
+        "y": 0.7933,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 39,
+        "name": "R5110",
+        "x": 0.5846,
+        "y": 0.8568,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 40,
+        "name": "R3805",
+        "x": 0.6015,
+        "y": 0.9281,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 41,
+        "name": "R1737",
+        "x": 0.5,
+        "y": 0.8667,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 42,
+        "name": "R1751",
+        "x": 0.5,
+        "y": 0.94,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 43,
+        "name": "R3992",
+        "x": 0.4154,
+        "y": 0.8568,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 44,
+        "name": "R5794",
+        "x": 0.3985,
+        "y": 0.9281,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 45,
+        "name": "R7853",
+        "x": 0.3586,
+        "y": 0.6685,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 46,
+        "name": "R9627",
+        "x": 0.3114,
+        "y": 0.7247,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 47,
+        "name": "R7340",
+        "x": 0.3354,
+        "y": 0.8277,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 48,
+        "name": "R4962",
+        "x": 0.3025,
+        "y": 0.8932,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 49,
+        "name": "R9401",
+        "x": 0.2643,
+        "y": 0.7809,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 50,
+        "name": "R8825",
+        "x": 0.2172,
+        "y": 0.8371,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 51,
+        "name": "R6514",
+        "x": 0.2059,
+        "y": 0.719,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 52,
+        "name": "R9425",
+        "x": 0.1471,
+        "y": 0.7627,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 1
+      },
+      {
+        "id": 53,
+        "name": "R7250",
+        "x": 0.4365,
+        "y": 0.4633,
+        "depth": 1,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 54,
+        "name": "R8468",
+        "x": 0.373,
+        "y": 0.4267,
+        "depth": 2,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 55,
+        "name": "R2419",
+        "x": 0.2833,
+        "y": 0.5382,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 56,
+        "name": "R4378",
+        "x": 0.2111,
+        "y": 0.5509,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 57,
+        "name": "R7297",
+        "x": 0.1633,
+        "y": 0.6452,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 58,
+        "name": "R4918",
+        "x": 0.096,
+        "y": 0.6743,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 59,
+        "name": "R1974",
+        "x": 0.1389,
+        "y": 0.5637,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 60,
+        "name": "R4661",
+        "x": 0.0667,
+        "y": 0.5764,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 61,
+        "name": "R3640",
+        "x": 0.134,
+        "y": 0.4787,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 62,
+        "name": "R4809",
+        "x": 0.0607,
+        "y": 0.4744,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 63,
+        "name": "R5128",
+        "x": 0.3095,
+        "y": 0.39,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 64,
+        "name": "R6976",
+        "x": 0.246,
+        "y": 0.3533,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 65,
+        "name": "R1113",
+        "x": 0.1487,
+        "y": 0.3948,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 66,
+        "name": "R6503",
+        "x": 0.0785,
+        "y": 0.3738,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 67,
+        "name": "R2379",
+        "x": 0.1825,
+        "y": 0.3167,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 68,
+        "name": "R8168",
+        "x": 0.1189,
+        "y": 0.28,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 69,
+        "name": "R9117",
+        "x": 0.2333,
+        "y": 0.2484,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 70,
+        "name": "R6254",
+        "x": 0.18,
+        "y": 0.1981,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 71,
+        "name": "R5304",
+        "x": 0.4248,
+        "y": 0.2933,
+        "depth": 3,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 72,
+        "name": "R1456",
+        "x": 0.3997,
+        "y": 0.2244,
+        "depth": 4,
+        "is_junction": true,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 73,
+        "name": "R1032",
+        "x": 0.2985,
+        "y": 0.1937,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 74,
+        "name": "R8331",
+        "x": 0.2582,
+        "y": 0.1324,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 75,
+        "name": "R5311",
+        "x": 0.3746,
+        "y": 0.1554,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 76,
+        "name": "R4129",
+        "x": 0.3495,
+        "y": 0.0865,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 77,
+        "name": "R5409",
+        "x": 0.4574,
+        "y": 0.1358,
+        "depth": 5,
+        "is_junction": false,
+        "is_dead_end": false,
+        "is_exit": false,
+        "top_branch": 2
+      },
+      {
+        "id": 78,
+        "name": "R8395",
+        "x": 0.4489,
+        "y": 0.063,
+        "depth": 6,
+        "is_junction": false,
+        "is_dead_end": true,
+        "is_exit": false,
+        "top_branch": 2
+      }
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        2,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        30,
+        35
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        38,
+        39
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        38,
+        41
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        38,
+        43
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        28,
+        45
+      ],
+      [
+        45,
+        46
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        46,
+        49
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        46,
+        51
+      ],
+      [
+        51,
+        52
+      ],
+      [
+        0,
+        53
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        54,
+        55
+      ],
+      [
+        55,
+        56
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        57,
+        58
+      ],
+      [
+        56,
+        59
+      ],
+      [
+        59,
+        60
+      ],
+      [
+        56,
+        61
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        54,
+        63
+      ],
+      [
+        63,
+        64
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        65,
+        66
+      ],
+      [
+        64,
+        67
+      ],
+      [
+        67,
+        68
+      ],
+      [
+        64,
+        69
+      ],
+      [
+        69,
+        70
+      ],
+      [
+        54,
+        71
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        73,
+        74
+      ],
+      [
+        72,
+        75
+      ],
+      [
+        75,
+        76
+      ],
+      [
+        72,
+        77
+      ],
+      [
+        77,
+        78
+      ]
+    ]
+  },
+  "messages": [
+    {
+      "tick": 5,
+      "from": "agent_26",
+      "to": "all",
+      "kind": "CLAIM",
+      "room_id": 27,
+      "top_branch": 1,
+      "text": "Claiming branch 1 via R6407 \u2014 explore other forks."
+    },
+    {
+      "tick": 9,
+      "from": "agent_49",
+      "to": "all",
+      "kind": "CLAIM",
+      "room_id": 1,
+      "top_branch": 0,
+      "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+    },
+    {
+      "tick": 13,
+      "from": "agent_8",
+      "to": "all",
+      "kind": "CLAIM",
+      "room_id": 1,
+      "top_branch": 0,
+      "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+    },
+    {
+      "tick": 20,
+      "from": "agent_12",
+      "to": "all",
+      "kind": "CLAIM",
+      "room_id": 1,
+      "top_branch": 0,
+      "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+    },
+    {
+      "tick": 30,
+      "from": "agent_49",
+      "to": "all",
+      "kind": "CLAIM",
+      "room_id": 3,
+      "top_branch": 0,
+      "text": "Claiming branch 0 via R9370 \u2014 explore other forks."
+    },
+    {
+      "tick": 45,
+      "from": "agent_26",
+      "to": "all",
+      "kind": "DEAD_END",
+      "room_id": 34,
+      "top_branch": -1,
+      "text": "Verified dead-end at R5753."
+    }
+  ],
+  "frames": [
+    {
+      "tick": 1,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 0,
+      "to_room": 27,
+      "room_name": "R6407",
+      "action": "move(R6407)",
+      "thought": "Advancing into corridor R6407 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 1 -> R6407 reduces energy (5.4), high novelty.",
+      "wm_energy": 5.4,
+      "wm_curiosity": 0.64,
+      "wm_verif_l1": 0.0983,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 2,
+      "overlap": 0.6,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 0,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "move(R7912)",
+      "thought": "Advancing into corridor R7912 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R7912 reduces energy (5.4), high novelty.",
+      "wm_energy": 5.4,
+      "wm_curiosity": 0.64,
+      "wm_verif_l1": 0.0979,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.5,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 0,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "move(R7912)",
+      "thought": "Advancing into corridor R7912 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R7912 reduces energy (5.4), high novelty.",
+      "wm_energy": 5.4,
+      "wm_curiosity": 0.64,
+      "wm_verif_l1": 0.0979,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.571,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 0,
+          "room": "R3752",
+          "visited_count": 1,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 0,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "move(R7912)",
+      "thought": "Advancing into corridor R7912 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R7912 reduces energy (5.4), high novelty.",
+      "wm_energy": 5.4,
+      "wm_curiosity": 0.64,
+      "wm_verif_l1": 0.0979,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 27,
+      "to_room": 27,
+      "room_name": "R6407",
+      "action": "message(all, CLAIM branch 1)",
+      "thought": "Broadcasting claim on branch 1 (R6407) so teammates divide the search.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Coordinating frontier: sharing claim on branch 1 to minimize swarm overlap.",
+      "wm_energy": 8.5,
+      "wm_curiosity": 0.257,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 5,
+        "from": "agent_26",
+        "to": "all",
+        "kind": "CLAIM",
+        "room_id": 27,
+        "top_branch": 1,
+        "text": "Claiming branch 1 via R6407 \u2014 explore other forks."
+      },
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.53,
+      "wm_curiosity": 0.254,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.53,
+      "wm_curiosity": 0.254,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.53,
+      "wm_curiosity": 0.254,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "message(all, CLAIM branch 0)",
+      "thought": "Broadcasting claim on branch 0 (R7912) so teammates divide the search.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Coordinating frontier: sharing claim on branch 0 to minimize swarm overlap.",
+      "wm_energy": 8.48,
+      "wm_curiosity": 0.261,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 9,
+        "from": "agent_49",
+        "to": "all",
+        "kind": "CLAIM",
+        "room_id": 1,
+        "top_branch": 0,
+        "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+      },
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.5,
+      "wm_curiosity": 0.257,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.5,
+      "wm_curiosity": 0.257,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 27,
+      "to_room": 27,
+      "room_name": "R6407",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 7.83,
+      "wm_curiosity": 0.337,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "message(all, CLAIM branch 0)",
+      "thought": "Broadcasting claim on branch 0 (R7912) so teammates divide the search.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Coordinating frontier: sharing claim on branch 0 to minimize swarm overlap.",
+      "wm_energy": 8.45,
+      "wm_curiosity": 0.264,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 13,
+        "from": "agent_8",
+        "to": "all",
+        "kind": "CLAIM",
+        "room_id": 1,
+        "top_branch": 0,
+        "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+      },
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.48,
+      "wm_curiosity": 0.261,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 7.81,
+      "wm_curiosity": 0.341,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 27,
+      "to_room": 27,
+      "room_name": "R6407",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 7.81,
+      "wm_curiosity": 0.341,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 3,
+      "overlap": 0.625,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 27,
+          "room": "R6407",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 27,
+      "to_room": 28,
+      "room_name": "R1353",
+      "action": "move(R1353)",
+      "thought": "Advancing into corridor R1353 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R1353 reduces energy (7.7), high novelty.",
+      "wm_energy": 7.71,
+      "wm_curiosity": 0.352,
+      "wm_verif_l1": 0.0367,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 4,
+      "overlap": 0.556,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 1,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "move(R6117)",
+      "thought": "Advancing into corridor R6117 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R6117 reduces energy (7.7), high novelty.",
+      "wm_energy": 7.71,
+      "wm_curiosity": 0.352,
+      "wm_verif_l1": 0.0367,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.5,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 1,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "move(R6117)",
+      "thought": "Advancing into corridor R6117 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R6117 reduces energy (7.7), high novelty.",
+      "wm_energy": 7.71,
+      "wm_curiosity": 0.352,
+      "wm_verif_l1": 0.0367,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.545,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 0,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 1,
+      "to_room": 1,
+      "room_name": "R7912",
+      "action": "message(all, CLAIM branch 0)",
+      "thought": "Broadcasting claim on branch 0 (R7912) so teammates divide the search.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Coordinating frontier: sharing claim on branch 0 to minimize swarm overlap.",
+      "wm_energy": 8.42,
+      "wm_curiosity": 0.267,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 20,
+        "from": "agent_12",
+        "to": "all",
+        "kind": "CLAIM",
+        "room_id": 1,
+        "top_branch": 0,
+        "text": "Claiming branch 0 via R7912 \u2014 explore other forks."
+      },
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.545,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 2,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.82,
+      "wm_curiosity": 0.23,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.545,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 1,
+          "room": "R7912",
+          "visited_count": 2,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 1,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "move(R6117)",
+      "thought": "Advancing into corridor R6117 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R6117 reduces energy (7.7), high novelty.",
+      "wm_energy": 7.68,
+      "wm_curiosity": 0.356,
+      "wm_verif_l1": 0.0367,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.583,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 28,
+      "to_room": 28,
+      "room_name": "R1353",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.82,
+      "wm_curiosity": 0.23,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.583,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 2,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 8.82,
+      "wm_curiosity": 0.23,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 5,
+      "overlap": 0.583,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 2,
+      "to_room": 19,
+      "room_name": "R2324",
+      "action": "move(R2324)",
+      "thought": "Advancing into corridor R2324 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 2 -> R2324 reduces energy (8.7), high novelty.",
+      "wm_energy": 8.71,
+      "wm_curiosity": 0.243,
+      "wm_verif_l1": 0.0452,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 6,
+      "overlap": 0.538,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 28,
+          "room": "R1353",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 28,
+      "to_room": 29,
+      "room_name": "R1054",
+      "action": "move(R1054)",
+      "thought": "Advancing into corridor R1054 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R1054 reduces energy (8.7), high novelty.",
+      "wm_energy": 8.71,
+      "wm_curiosity": 0.243,
+      "wm_verif_l1": 0.0467,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 7,
+      "overlap": 0.5,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 2,
+      "to_room": 11,
+      "room_name": "R8499",
+      "action": "move(R8499)",
+      "thought": "Advancing into corridor R8499 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 1 -> R8499 reduces energy (8.7), high novelty.",
+      "wm_energy": 8.71,
+      "wm_curiosity": 0.243,
+      "wm_verif_l1": 0.0455,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 8,
+      "overlap": 0.467,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 3,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 2,
+      "to_room": 3,
+      "room_name": "R9370",
+      "action": "move(R9370)",
+      "thought": "Advancing into corridor R9370 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R9370 reduces energy (8.7), high novelty.",
+      "wm_energy": 8.71,
+      "wm_curiosity": 0.243,
+      "wm_verif_l1": 0.0467,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 9,
+      "overlap": 0.438,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 11,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "move(R2376)",
+      "thought": "Advancing into corridor R2376 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R2376 reduces energy (9.6), high novelty.",
+      "wm_energy": 9.6,
+      "wm_curiosity": 0.127,
+      "wm_verif_l1": 0.067,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 10,
+      "overlap": 0.412,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 3,
+      "to_room": 3,
+      "room_name": "R9370",
+      "action": "message(all, CLAIM branch 0)",
+      "thought": "Broadcasting claim on branch 0 (R9370) so teammates divide the search.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Coordinating frontier: sharing claim on branch 0 to minimize swarm overlap.",
+      "wm_energy": 9.6,
+      "wm_curiosity": 0.127,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 30,
+        "from": "agent_49",
+        "to": "all",
+        "kind": "CLAIM",
+        "room_id": 3,
+        "top_branch": 0,
+        "text": "Claiming branch 0 via R9370 \u2014 explore other forks."
+      },
+      "solved": false,
+      "unique_rooms": 10,
+      "overlap": 0.412,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 19,
+      "to_room": 19,
+      "room_name": "R2324",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 9.63,
+      "wm_curiosity": 0.122,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 10,
+      "overlap": 0.412,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 29,
+      "to_room": 29,
+      "room_name": "R1054",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 9.63,
+      "wm_curiosity": 0.122,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 10,
+      "overlap": 0.412,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 12,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 10.05,
+      "wm_curiosity": 0.082,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 10,
+      "overlap": 0.412,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 29,
+          "room": "R1054",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 29,
+      "to_room": 30,
+      "room_name": "R1442",
+      "action": "move(R1442)",
+      "thought": "Advancing into corridor R1442 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R1442 reduces energy (9.6), high novelty.",
+      "wm_energy": 9.57,
+      "wm_curiosity": 0.13,
+      "wm_verif_l1": 0.0671,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 11,
+      "overlap": 0.389,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 19,
+          "room": "R2324",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 19,
+      "to_room": 2,
+      "room_name": "R6117",
+      "action": "move(R6117) [backtrack]",
+      "thought": "Branch R2324 exhausted; backtracking to R6117.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious confirmed dead-end at R2324; retreating to R6117.",
+      "wm_energy": 9.57,
+      "wm_curiosity": 0.13,
+      "wm_verif_l1": 0.0576,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 11,
+      "overlap": 0.389,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 3,
+          "room": "R9370",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 3,
+      "to_room": 4,
+      "room_name": "R5566",
+      "action": "move(R5566)",
+      "thought": "Advancing into corridor R5566 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R5566 reduces energy (8.9), high novelty.",
+      "wm_energy": 8.87,
+      "wm_curiosity": 0.214,
+      "wm_verif_l1": 0.0355,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 12,
+      "overlap": 0.368,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 30,
+      "to_room": 33,
+      "room_name": "R2474",
+      "action": "move(R2474)",
+      "thought": "Advancing into corridor R2474 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 1 -> R2474 reduces energy (9.9), high novelty.",
+      "wm_energy": 9.93,
+      "wm_curiosity": 0.097,
+      "wm_verif_l1": 0.046,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 13,
+      "overlap": 0.35,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 2,
+          "room": "R6117",
+          "visited_count": 4,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 2,
+      "to_room": 11,
+      "room_name": "R8499",
+      "action": "move(R8499)",
+      "thought": "Advancing into corridor R8499 (branch 0).",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious vetoed door(s) [0, 2] (dead-end/claimed). Guided to R8499 (curiosity +0.03).",
+      "wm_energy": 10.43,
+      "wm_curiosity": 0.031,
+      "wm_verif_l1": 0.1384,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 13,
+      "overlap": 0.381,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 4,
+      "to_room": 5,
+      "room_name": "R4818",
+      "action": "move(R4818)",
+      "thought": "Advancing into corridor R4818 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R4818 reduces energy (9.9), high novelty.",
+      "wm_energy": 9.93,
+      "wm_curiosity": 0.097,
+      "wm_verif_l1": 0.0462,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 14,
+      "overlap": 0.364,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 5,
+          "room": "R4818",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 12,
+      "to_room": 17,
+      "room_name": "R1444",
+      "action": "move(R1444)",
+      "thought": "Advancing into corridor R1444 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 2 -> R1444 reduces energy (9.9), high novelty.",
+      "wm_energy": 9.93,
+      "wm_curiosity": 0.097,
+      "wm_verif_l1": 0.0455,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 15,
+      "overlap": 0.348,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 17,
+          "room": "R1444",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 5,
+          "room": "R4818",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 17,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "move(R2376) [backtrack]",
+      "thought": "Branch R1444 exhausted; backtracking to R2376.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious confirmed dead-end at R1444; retreating to R2376.",
+      "wm_energy": 10.77,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0656,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 15,
+      "overlap": 0.348,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 5,
+          "room": "R4818",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 5,
+      "to_room": 4,
+      "room_name": "R5566",
+      "action": "move(R5566) [backtrack]",
+      "thought": "Branch R4818 exhausted; backtracking to R5566.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious confirmed dead-end at R4818; retreating to R5566.",
+      "wm_energy": 10.77,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0646,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 15,
+      "overlap": 0.348,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 33,
+      "to_room": 34,
+      "room_name": "R5753",
+      "action": "move(R5753)",
+      "thought": "Advancing into corridor R5753 (branch 1).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R5753 reduces energy (10.8), high novelty.",
+      "wm_energy": 10.77,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0672,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.333,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 11,
+          "room": "R8499",
+          "visited_count": 5,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 11,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "move(R2376)",
+      "thought": "Advancing into corridor R2376 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R2376 reduces energy (9.5), high novelty.",
+      "wm_energy": 9.51,
+      "wm_curiosity": 0.136,
+      "wm_verif_l1": 0.0671,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.36,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 34,
+      "to_room": 34,
+      "room_name": "R5753",
+      "action": "message(all, DEAD_END R5753)",
+      "thought": "Warning swarm: R5753 is a verified dead end.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Broadcasting verified dead-end at R5753 to prune teammates' search.",
+      "wm_energy": 11.09,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0,
+      "message": {
+        "tick": 45,
+        "from": "agent_26",
+        "to": "all",
+        "kind": "DEAD_END",
+        "room_id": 34,
+        "top_branch": -1,
+        "text": "Verified dead-end at R5753."
+      },
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.36,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 12,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 10.96,
+      "wm_curiosity": -0.034,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.36,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 47,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 4,
+      "to_room": 4,
+      "room_name": "R5566",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 10.95,
+      "wm_curiosity": -0.025,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.36,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 1,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 48,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 12,
+      "to_room": 12,
+      "room_name": "R2376",
+      "action": "read_messages(1)",
+      "thought": "Read 1 peer update(s); updated claimed/dead-end map.",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Absorbed 1 swarm observations into latent map.",
+      "wm_energy": 9.97,
+      "wm_curiosity": 0.092,
+      "wm_verif_l1": 0.0,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 16,
+      "overlap": 0.36,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 49,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 12,
+      "to_room": 15,
+      "room_name": "R3553",
+      "action": "move(R3553)",
+      "thought": "Advancing into corridor R3553 (branch 0).",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious vetoed door(s) [2] (dead-end/claimed). Guided to R3553 (curiosity -0.02).",
+      "wm_energy": 10.85,
+      "wm_curiosity": -0.019,
+      "wm_verif_l1": 0.0956,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 17,
+      "overlap": 0.346,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 12,
+          "room": "R2376",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 50,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 12,
+      "to_room": 17,
+      "room_name": "R1444",
+      "action": "move(R1444)",
+      "thought": "Advancing into corridor R1444 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 2 -> R1444 reduces energy (9.8), high novelty.",
+      "wm_energy": 9.85,
+      "wm_curiosity": 0.107,
+      "wm_verif_l1": 0.0457,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 17,
+      "overlap": 0.37,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 17,
+          "room": "R1444",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 4,
+          "room": "R5566",
+          "visited_count": 6,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 51,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 4,
+      "to_room": 7,
+      "room_name": "R3243",
+      "action": "move(R3243)",
+      "thought": "Advancing into corridor R3243 (branch 0).",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious vetoed door(s) [0] (dead-end/claimed). Guided to R3243 (curiosity -0.01).",
+      "wm_energy": 10.82,
+      "wm_curiosity": -0.01,
+      "wm_verif_l1": 0.0915,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 18,
+      "overlap": 0.357,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 34,
+          "room": "R5753",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 17,
+          "room": "R1444",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 7,
+          "room": "R3243",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 52,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 34,
+      "to_room": 33,
+      "room_name": "R2474",
+      "action": "move(R2474) [backtrack]",
+      "thought": "Branch R5753 exhausted; backtracking to R2474.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious confirmed dead-end at R5753; retreating to R2474.",
+      "wm_energy": 11.58,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0522,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 18,
+      "overlap": 0.357,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 17,
+          "room": "R1444",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 7,
+          "room": "R3243",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 53,
+      "actor": "agent_12",
+      "actor_idx": 2,
+      "from_room": 17,
+      "to_room": 18,
+      "room_name": "R4463",
+      "action": "move(R4463)",
+      "thought": "Advancing into corridor R4463 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R4463 reduces energy (10.7), high novelty.",
+      "wm_energy": 10.68,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0673,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 19,
+      "overlap": 0.345,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 33,
+          "room": "R2474",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 18,
+          "room": "R4463",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 7,
+          "room": "R3243",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 54,
+      "actor": "agent_26",
+      "actor_idx": 1,
+      "from_room": 33,
+      "to_room": 30,
+      "room_name": "R1442",
+      "action": "move(R1442) [backtrack]",
+      "thought": "Branch R2474 exhausted; backtracking to R1442.",
+      "wm_signal": "STOP_VETO",
+      "wm_voice": "Subconscious confirmed dead-end at R2474; retreating to R1442.",
+      "wm_energy": 11.92,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.1562,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 19,
+      "overlap": 0.345,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 15,
+          "room": "R3553",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 18,
+          "room": "R4463",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 7,
+          "room": "R3243",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 55,
+      "actor": "agent_8",
+      "actor_idx": 0,
+      "from_room": 15,
+      "to_room": 16,
+      "room_name": "R5508",
+      "action": "move(R5508)",
+      "thought": "Advancing into corridor R5508 (branch 0).",
+      "wm_signal": "PROCEED",
+      "wm_voice": "Imagined door 0 -> R5508 reduces energy (10.7), high novelty.",
+      "wm_energy": 10.68,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.0673,
+      "message": null,
+      "solved": false,
+      "unique_rooms": 20,
+      "overlap": 0.333,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 16,
+          "room": "R5508",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 18,
+          "room": "R4463",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 7,
+          "room": "R3243",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        }
+      ]
+    },
+    {
+      "tick": 56,
+      "actor": "agent_49",
+      "actor_idx": 3,
+      "from_room": 7,
+      "to_room": 8,
+      "room_name": "R1162",
+      "action": "move(R1162)",
+      "thought": "EXIT DISCOVERED at R1162! Team reward unlocked.",
+      "wm_signal": "DISCOVERY",
+      "wm_voice": "Exit reached at R1162! Latent energy collapsed to 0.0.",
+      "wm_energy": 10.68,
+      "wm_curiosity": 0.0,
+      "wm_verif_l1": 0.1489,
+      "message": null,
+      "solved": true,
+      "unique_rooms": 21,
+      "overlap": 0.323,
+      "agents_state": [
+        {
+          "name": "agent_8",
+          "pos": 16,
+          "room": "R5508",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_26",
+          "pos": 30,
+          "room": "R1442",
+          "visited_count": 7,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": false
+        },
+        {
+          "name": "agent_12",
+          "pos": 18,
+          "room": "R4463",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 1,
+          "found_exit": false
+        },
+        {
+          "name": "agent_49",
+          "pos": 8,
+          "room": "R1162",
+          "visited_count": 8,
+          "unread": 0,
+          "msgs_sent": 2,
+          "found_exit": true
+        }
+      ]
+    }
+  ]
+}

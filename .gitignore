@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Ephemeral runtime config & logs
+data/t4_config.json
+*.log
+
+# Compiled release APKs (attached to GitHub Releases instead of git tree)
+dist/*.apk
+dist/*.aab
+
+# Node & Capacitor / Android build artifacts
+mobile/node_modules/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/capacitor-cordova-android-plugins/build/
+*.keystore
+*.jks
+*.iml
+.idea/
+.DS_Store
+Thumbs.db

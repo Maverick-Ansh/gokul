@@ -1,0 +1,6700 @@
+{
+  "env_type": "maze_subconscious",
+  "maze_seed": 4096,
+  "width": 11,
+  "height": 11,
+  "grid": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "start": [
+    1,
+    1
+  ],
+  "exit": [
+    3,
+    5
+  ],
+  "shortest_path": 30,
+  "solved": true,
+  "steps_taken": 66,
+  "lookahead": 3,
+  "curiosity_weight": 0.35,
+  "steps": [
+    {
+      "step": 1,
+      "pos": [
+        1,
+        1
+      ],
+      "next_pos": [
+        2,
+        1
+      ],
+      "action": "E",
+      "true_dist": 29,
+      "wm_energy": 34.62,
+      "curiosity": 1.103,
+      "epistemic": 0.1632,
+      "verif_l1": 0.1501,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E (higher imagined energy / dead-end). Guiding E -> [2, 1] (E=34.6).",
+      "agent_thought": "At [1, 1], weighing open exits. WM projects E yields lowest future energy (34.6) and fresh value (+1.10). Moving E.",
+      "slm_trace": "State [1, 1] | Choose E -> [2, 1] | PredE=34.6 | VerifErr=0.150",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 35.61,
+          "energy_rollout": [
+            35.61,
+            42.35,
+            45.16
+          ],
+          "epistemic": 0.2841,
+          "curiosity": 1.273,
+          "total_cost": 89.767,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 34.62,
+          "energy_rollout": [
+            34.62,
+            41.91,
+            45.21
+          ],
+          "epistemic": 0.1632,
+          "curiosity": 1.103,
+          "total_cost": 39.477,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=40.6, curiosity=1.10)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 35.07,
+          "energy_rollout": [
+            35.07,
+            42.17,
+            45.22
+          ],
+          "epistemic": 0.2262,
+          "curiosity": 1.192,
+          "total_cost": 89.626,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            1
+          ],
+          "is_wall": true,
+          "energy_1": 35.6,
+          "energy_rollout": [
+            35.6,
+            42.32,
+            45.1
+          ],
+          "epistemic": 0.2409,
+          "curiosity": 1.212,
+          "total_cost": 89.795,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "pos": [
+        2,
+        1
+      ],
+      "next_pos": [
+        3,
+        1
+      ],
+      "action": "E",
+      "true_dist": 28,
+      "wm_energy": 39.86,
+      "curiosity": 1.048,
+      "epistemic": 0.1236,
+      "verif_l1": 0.1661,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [3, 1] (E=39.9).",
+      "agent_thought": "At [2, 1], weighing open exits. WM projects E yields lowest future energy (39.9) and fresh value (+1.05). Moving E.",
+      "slm_trace": "State [2, 1] | Choose E -> [3, 1] | PredE=39.9 | VerifErr=0.166",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            2,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 41.13,
+          "energy_rollout": [
+            41.13,
+            42.83,
+            43.15
+          ],
+          "epistemic": 0.4512,
+          "curiosity": 1.507,
+          "total_cost": 90.864,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            3,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 39.86,
+          "energy_rollout": [
+            39.86,
+            42.6,
+            43.4
+          ],
+          "epistemic": 0.1236,
+          "curiosity": 1.048,
+          "total_cost": 40.905,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=42.0, curiosity=1.05)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            2,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 39.69,
+          "energy_rollout": [
+            39.69,
+            42.59,
+            43.39
+          ],
+          "epistemic": 0.3867,
+          "curiosity": 1.416,
+          "total_cost": 90.471,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            1,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 40.46,
+          "energy_rollout": [
+            40.46,
+            42.62,
+            43.01
+          ],
+          "epistemic": 0.1579,
+          "curiosity": 0.84,
+          "total_cost": 44.19,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=42.0, curiosity=0.84)."
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "pos": [
+        3,
+        1
+      ],
+      "next_pos": [
+        4,
+        1
+      ],
+      "action": "E",
+      "true_dist": 27,
+      "wm_energy": 39.69,
+      "curiosity": 1.028,
+      "epistemic": 0.1093,
+      "verif_l1": 0.2049,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [4, 1] (E=39.7).",
+      "agent_thought": "At [3, 1], weighing open exits. WM projects E yields lowest future energy (39.7) and fresh value (+1.03). Moving E.",
+      "slm_trace": "State [3, 1] | Choose E -> [4, 1] | PredE=39.7 | VerifErr=0.205",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 40.96,
+          "energy_rollout": [
+            40.96,
+            42.24,
+            42.56
+          ],
+          "epistemic": 0.3962,
+          "curiosity": 1.43,
+          "total_cost": 90.491,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 39.69,
+          "energy_rollout": [
+            39.69,
+            42.05,
+            42.66
+          ],
+          "epistemic": 0.1093,
+          "curiosity": 1.028,
+          "total_cost": 40.438,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=41.5, curiosity=1.03)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 39.53,
+          "energy_rollout": [
+            39.53,
+            42.08,
+            42.68
+          ],
+          "epistemic": 0.3379,
+          "curiosity": 1.348,
+          "total_cost": 90.081,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 40.24,
+          "energy_rollout": [
+            40.24,
+            42.02,
+            42.4
+          ],
+          "epistemic": 0.1419,
+          "curiosity": 0.817,
+          "total_cost": 43.735,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=41.6, curiosity=0.82)."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "pos": [
+        4,
+        1
+      ],
+      "next_pos": [
+        5,
+        1
+      ],
+      "action": "E",
+      "true_dist": 26,
+      "wm_energy": 37.04,
+      "curiosity": 1.053,
+      "epistemic": 0.1272,
+      "verif_l1": 0.2037,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [5, 1] (E=37.0).",
+      "agent_thought": "At [4, 1], weighing open exits. WM projects E yields lowest future energy (37.0) and fresh value (+1.05). Moving E.",
+      "slm_trace": "State [4, 1] | Choose E -> [5, 1] | PredE=37.0 | VerifErr=0.204",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            4,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 38.22,
+          "energy_rollout": [
+            38.22,
+            40.47,
+            41.76
+          ],
+          "epistemic": 0.4156,
+          "curiosity": 1.457,
+          "total_cost": 88.689,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            5,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 37.04,
+          "energy_rollout": [
+            37.04,
+            40.22,
+            41.82
+          ],
+          "epistemic": 0.1272,
+          "curiosity": 1.053,
+          "total_cost": 38.639,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=39.7, curiosity=1.05)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            4,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 37.07,
+          "energy_rollout": [
+            37.07,
+            40.33,
+            41.89
+          ],
+          "epistemic": 0.3726,
+          "curiosity": 1.397,
+          "total_cost": 88.367,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            3,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 37.53,
+          "energy_rollout": [
+            37.53,
+            40.19,
+            41.53
+          ],
+          "epistemic": 0.1517,
+          "curiosity": 0.831,
+          "total_cost": 41.919,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=39.8, curiosity=0.83)."
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "pos": [
+        5,
+        1
+      ],
+      "next_pos": [
+        6,
+        1
+      ],
+      "action": "E",
+      "true_dist": 25,
+      "wm_energy": 33.26,
+      "curiosity": 1.07,
+      "epistemic": 0.139,
+      "verif_l1": 0.1482,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [6, 1] (E=33.3).",
+      "agent_thought": "At [5, 1], weighing open exits. WM projects E yields lowest future energy (33.3) and fresh value (+1.07). Moving E.",
+      "slm_trace": "State [5, 1] | Choose E -> [6, 1] | PredE=33.3 | VerifErr=0.148",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 34.26,
+          "energy_rollout": [
+            34.26,
+            38.12,
+            40.82
+          ],
+          "epistemic": 0.3279,
+          "curiosity": 1.334,
+          "total_cost": 86.398,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 33.26,
+          "energy_rollout": [
+            33.26,
+            37.81,
+            40.82
+          ],
+          "epistemic": 0.139,
+          "curiosity": 1.07,
+          "total_cost": 36.23,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=37.3, curiosity=1.07)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 33.49,
+          "energy_rollout": [
+            33.49,
+            38.02,
+            40.97
+          ],
+          "epistemic": 0.2782,
+          "curiosity": 1.265,
+          "total_cost": 86.228,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 33.68,
+          "energy_rollout": [
+            33.68,
+            37.79,
+            40.53
+          ],
+          "epistemic": 0.1367,
+          "curiosity": 0.81,
+          "total_cost": 39.519,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=37.3, curiosity=0.81)."
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "pos": [
+        6,
+        1
+      ],
+      "next_pos": [
+        7,
+        1
+      ],
+      "action": "E",
+      "true_dist": 24,
+      "wm_energy": 31.58,
+      "curiosity": 1.073,
+      "epistemic": 0.1417,
+      "verif_l1": 0.2449,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [7, 1] (E=31.6).",
+      "agent_thought": "At [6, 1], weighing open exits. WM projects E yields lowest future energy (31.6) and fresh value (+1.07). Moving E.",
+      "slm_trace": "State [6, 1] | Choose E -> [7, 1] | PredE=31.6 | VerifErr=0.245",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            6,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 32.32,
+          "energy_rollout": [
+            32.32,
+            36.41,
+            39.71
+          ],
+          "epistemic": 0.312,
+          "curiosity": 1.312,
+          "total_cost": 84.838,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            7,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 31.58,
+          "energy_rollout": [
+            31.58,
+            36.2,
+            39.73
+          ],
+          "epistemic": 0.1417,
+          "curiosity": 1.073,
+          "total_cost": 34.766,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=35.8, curiosity=1.07)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            6,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 31.93,
+          "energy_rollout": [
+            31.93,
+            36.51,
+            39.97
+          ],
+          "epistemic": 0.2686,
+          "curiosity": 1.251,
+          "total_cost": 84.885,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            5,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 31.74,
+          "energy_rollout": [
+            31.74,
+            36.05,
+            39.37
+          ],
+          "epistemic": 0.1463,
+          "curiosity": 0.824,
+          "total_cost": 37.898,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=35.7, curiosity=0.82)."
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "pos": [
+        7,
+        1
+      ],
+      "next_pos": [
+        7,
+        2
+      ],
+      "action": "S",
+      "true_dist": 23,
+      "wm_energy": 27.59,
+      "curiosity": 1.133,
+      "epistemic": 0.1842,
+      "verif_l1": 0.3248,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted S,W (higher imagined energy / dead-end). Guiding S -> [7, 2] (E=27.6).",
+      "agent_thought": "At [7, 1], weighing open exits. WM projects S yields lowest future energy (27.6) and fresh value (+1.13). Moving S.",
+      "slm_trace": "State [7, 1] | Choose S -> [7, 2] | PredE=27.6 | VerifErr=0.325",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 28.19,
+          "energy_rollout": [
+            28.19,
+            34.3,
+            38.87
+          ],
+          "epistemic": 0.2339,
+          "curiosity": 1.203,
+          "total_cost": 82.581,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            1
+          ],
+          "is_wall": true,
+          "energy_1": 27.24,
+          "energy_rollout": [
+            27.24,
+            33.75,
+            38.74
+          ],
+          "epistemic": 0.1563,
+          "curiosity": 1.094,
+          "total_cost": 82.147,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 27.59,
+          "energy_rollout": [
+            27.59,
+            34.08,
+            38.93
+          ],
+          "epistemic": 0.1842,
+          "curiosity": 1.133,
+          "total_cost": 32.4,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=33.5, curiosity=1.13)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 27.79,
+          "energy_rollout": [
+            27.79,
+            33.96,
+            38.56
+          ],
+          "epistemic": 0.1326,
+          "curiosity": 0.804,
+          "total_cost": 35.631,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=33.4, curiosity=0.80)."
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "pos": [
+        7,
+        2
+      ],
+      "next_pos": [
+        8,
+        2
+      ],
+      "action": "E",
+      "true_dist": 24,
+      "wm_energy": 29.06,
+      "curiosity": 1.168,
+      "epistemic": 0.2095,
+      "verif_l1": 0.3727,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,E,S (higher imagined energy / dead-end). Guiding E -> [8, 2] (E=29.1).",
+      "agent_thought": "At [7, 2], weighing open exits. WM projects E yields lowest future energy (29.1) and fresh value (+1.17). Moving E.",
+      "slm_trace": "State [7, 2] | Choose E -> [8, 2] | PredE=29.1 | VerifErr=0.373",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 29.1,
+          "energy_rollout": [
+            29.1,
+            34.53,
+            39.78
+          ],
+          "epistemic": 0.1494,
+          "curiosity": 0.828,
+          "total_cost": 36.639,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=34.5, curiosity=0.83)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 29.06,
+          "energy_rollout": [
+            29.06,
+            34.63,
+            39.96
+          ],
+          "epistemic": 0.2095,
+          "curiosity": 1.168,
+          "total_cost": 33.382,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=34.6, curiosity=1.17)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 29.29,
+          "energy_rollout": [
+            29.29,
+            34.85,
+            40.15
+          ],
+          "epistemic": 0.1688,
+          "curiosity": 1.111,
+          "total_cost": 33.654,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=34.8, curiosity=1.11)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 28.87,
+          "energy_rollout": [
+            28.87,
+            34.38,
+            39.59
+          ],
+          "epistemic": 0.2519,
+          "curiosity": 1.228,
+          "total_cost": 83.052,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "pos": [
+        8,
+        2
+      ],
+      "next_pos": [
+        9,
+        2
+      ],
+      "action": "E",
+      "true_dist": 25,
+      "wm_energy": 21.7,
+      "curiosity": 1.183,
+      "epistemic": 0.2201,
+      "verif_l1": 0.3858,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [9, 2] (E=21.7).",
+      "agent_thought": "At [8, 2], weighing open exits. WM projects E yields lowest future energy (21.7) and fresh value (+1.18). Moving E.",
+      "slm_trace": "State [8, 2] | Choose E -> [9, 2] | PredE=21.7 | VerifErr=0.386",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            8,
+            1
+          ],
+          "is_wall": true,
+          "energy_1": 21.72,
+          "energy_rollout": [
+            21.72,
+            27.52,
+            33.49
+          ],
+          "epistemic": 0.2305,
+          "curiosity": 1.198,
+          "total_cost": 76.38,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            9,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 21.7,
+          "energy_rollout": [
+            21.7,
+            27.43,
+            33.38
+          ],
+          "epistemic": 0.2201,
+          "curiosity": 1.183,
+          "total_cost": 26.321,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=27.5, curiosity=1.18)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            8,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 21.73,
+          "energy_rollout": [
+            21.73,
+            27.49,
+            33.45
+          ],
+          "epistemic": 0.2136,
+          "curiosity": 1.174,
+          "total_cost": 76.382,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            7,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 21.83,
+          "energy_rollout": [
+            21.83,
+            27.64,
+            33.61
+          ],
+          "epistemic": 0.1908,
+          "curiosity": 0.886,
+          "total_cost": 29.808,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=27.7, curiosity=0.89)."
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "pos": [
+        9,
+        2
+      ],
+      "next_pos": [
+        9,
+        1
+      ],
+      "action": "N",
+      "true_dist": 26,
+      "wm_energy": 25.32,
+      "curiosity": 1.103,
+      "epistemic": 0.1631,
+      "verif_l1": 0.4129,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S,W (higher imagined energy / dead-end). Guiding N -> [9, 1] (E=25.3).",
+      "agent_thought": "At [9, 2], weighing open exits. WM projects N yields lowest future energy (25.3) and fresh value (+1.10). Moving N.",
+      "slm_trace": "State [9, 2] | Choose N -> [9, 1] | PredE=25.3 | VerifErr=0.413",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 25.32,
+          "energy_rollout": [
+            25.32,
+            31.15,
+            36.86
+          ],
+          "epistemic": 0.1631,
+          "curiosity": 1.103,
+          "total_cost": 30.009,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=31.1, curiosity=1.10)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 25.5,
+          "energy_rollout": [
+            25.5,
+            31.32,
+            37.03
+          ],
+          "epistemic": 0.2372,
+          "curiosity": 1.207,
+          "total_cost": 80.078,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 25.31,
+          "energy_rollout": [
+            25.31,
+            31.2,
+            36.92
+          ],
+          "epistemic": 0.1779,
+          "curiosity": 1.124,
+          "total_cost": 30.018,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.1, curiosity=1.12)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 25.4,
+          "energy_rollout": [
+            25.4,
+            31.28,
+            36.97
+          ],
+          "epistemic": 0.1971,
+          "curiosity": 0.895,
+          "total_cost": 33.325,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=31.2, curiosity=0.89)."
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "pos": [
+        9,
+        1
+      ],
+      "next_pos": [
+        9,
+        2
+      ],
+      "action": "S",
+      "true_dist": 25,
+      "wm_energy": 25.07,
+      "curiosity": 0.993,
+      "epistemic": 0.2675,
+      "verif_l1": 0.3852,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted S (higher imagined energy / dead-end). Guiding S -> [9, 2] (E=25.1).",
+      "agent_thought": "At [9, 1], weighing open exits. WM projects S yields lowest future energy (25.1) and fresh value (+0.99). Moving S.",
+      "slm_trace": "State [9, 1] | Choose S -> [9, 2] | PredE=25.1 | VerifErr=0.385",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            0
+          ],
+          "is_wall": true,
+          "energy_1": 25.19,
+          "energy_rollout": [
+            25.19,
+            31.11,
+            37.19
+          ],
+          "epistemic": 0.207,
+          "curiosity": 1.165,
+          "total_cost": 80.0,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            1
+          ],
+          "is_wall": true,
+          "energy_1": 25.16,
+          "energy_rollout": [
+            25.16,
+            31.03,
+            37.09
+          ],
+          "epistemic": 0.2367,
+          "curiosity": 1.206,
+          "total_cost": 79.887,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 25.07,
+          "energy_rollout": [
+            25.07,
+            30.97,
+            37.04
+          ],
+          "epistemic": 0.2675,
+          "curiosity": 0.993,
+          "total_cost": 33.031,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.0, curiosity=0.99)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            1
+          ],
+          "is_wall": true,
+          "energy_1": 25.29,
+          "energy_rollout": [
+            25.29,
+            31.23,
+            37.31
+          ],
+          "epistemic": 0.2836,
+          "curiosity": 1.272,
+          "total_cost": 80.003,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "pos": [
+        9,
+        2
+      ],
+      "next_pos": [
+        9,
+        3
+      ],
+      "action": "S",
+      "true_dist": 24,
+      "wm_energy": 28.89,
+      "curiosity": 1.133,
+      "epistemic": 0.184,
+      "verif_l1": 0.3388,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S,W (higher imagined energy / dead-end). Guiding S -> [9, 3] (E=28.9).",
+      "agent_thought": "At [9, 2], weighing open exits. WM projects S yields lowest future energy (28.9) and fresh value (+1.13). Moving S.",
+      "slm_trace": "State [9, 2] | Choose S -> [9, 3] | PredE=28.9 | VerifErr=0.339",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            1
+          ],
+          "is_wall": false,
+          "energy_1": 28.8,
+          "energy_rollout": [
+            28.8,
+            34.42,
+            39.97
+          ],
+          "epistemic": 0.1769,
+          "curiosity": 0.866,
+          "total_cost": 36.533,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=34.4, curiosity=0.87)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 29.05,
+          "energy_rollout": [
+            29.05,
+            34.59,
+            40.13
+          ],
+          "epistemic": 0.2564,
+          "curiosity": 1.234,
+          "total_cost": 83.357,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 28.89,
+          "energy_rollout": [
+            28.89,
+            34.51,
+            40.05
+          ],
+          "epistemic": 0.184,
+          "curiosity": 1.133,
+          "total_cost": 33.352,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=34.5, curiosity=1.13)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 28.9,
+          "energy_rollout": [
+            28.9,
+            34.56,
+            40.09
+          ],
+          "epistemic": 0.2391,
+          "curiosity": 0.953,
+          "total_cost": 36.563,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=34.5, curiosity=0.95)."
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "pos": [
+        9,
+        3
+      ],
+      "next_pos": [
+        9,
+        4
+      ],
+      "action": "S",
+      "true_dist": 23,
+      "wm_energy": 27.52,
+      "curiosity": 1.112,
+      "epistemic": 0.1696,
+      "verif_l1": 0.3446,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [9, 4] (E=27.5).",
+      "agent_thought": "At [9, 3], weighing open exits. WM projects S yields lowest future energy (27.5) and fresh value (+1.11). Moving S.",
+      "slm_trace": "State [9, 3] | Choose S -> [9, 4] | PredE=27.5 | VerifErr=0.345",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 27.35,
+          "energy_rollout": [
+            27.35,
+            32.98,
+            38.51
+          ],
+          "epistemic": 0.1597,
+          "curiosity": 0.729,
+          "total_cost": 38.217,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=32.9); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 27.58,
+          "energy_rollout": [
+            27.58,
+            33.18,
+            38.71
+          ],
+          "epistemic": 0.2696,
+          "curiosity": 1.253,
+          "total_cost": 81.905,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 27.52,
+          "energy_rollout": [
+            27.52,
+            33.16,
+            38.69
+          ],
+          "epistemic": 0.1696,
+          "curiosity": 1.112,
+          "total_cost": 32.008,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=33.1, curiosity=1.11)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 27.38,
+          "energy_rollout": [
+            27.38,
+            33.06,
+            38.57
+          ],
+          "epistemic": 0.2052,
+          "curiosity": 1.162,
+          "total_cost": 81.84,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "pos": [
+        9,
+        4
+      ],
+      "next_pos": [
+        9,
+        5
+      ],
+      "action": "S",
+      "true_dist": 22,
+      "wm_energy": 25.37,
+      "curiosity": 1.222,
+      "epistemic": 0.248,
+      "verif_l1": 0.3003,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [9, 5] (E=25.4).",
+      "agent_thought": "At [9, 4], weighing open exits. WM projects S yields lowest future energy (25.4) and fresh value (+1.22). Moving S.",
+      "slm_trace": "State [9, 4] | Choose S -> [9, 5] | PredE=25.4 | VerifErr=0.300",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 25.53,
+          "energy_rollout": [
+            25.53,
+            31.27,
+            37.06
+          ],
+          "epistemic": 0.2301,
+          "curiosity": 0.941,
+          "total_cost": 33.345,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=31.3, curiosity=0.94)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 25.63,
+          "energy_rollout": [
+            25.63,
+            31.34,
+            37.11
+          ],
+          "epistemic": 0.241,
+          "curiosity": 1.212,
+          "total_cost": 80.151,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 25.37,
+          "energy_rollout": [
+            25.37,
+            31.15,
+            36.93
+          ],
+          "epistemic": 0.248,
+          "curiosity": 1.222,
+          "total_cost": 29.929,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.2, curiosity=1.22)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 25.68,
+          "energy_rollout": [
+            25.68,
+            31.45,
+            37.23
+          ],
+          "epistemic": 0.2459,
+          "curiosity": 1.219,
+          "total_cost": 80.235,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "pos": [
+        9,
+        5
+      ],
+      "next_pos": [
+        9,
+        6
+      ],
+      "action": "S",
+      "true_dist": 23,
+      "wm_energy": 23.24,
+      "curiosity": 1.208,
+      "epistemic": 0.238,
+      "verif_l1": 0.2853,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S,W (higher imagined energy / dead-end). Guiding S -> [9, 6] (E=23.2).",
+      "agent_thought": "At [9, 5], weighing open exits. WM projects S yields lowest future energy (23.2) and fresh value (+1.21). Moving S.",
+      "slm_trace": "State [9, 5] | Choose S -> [9, 6] | PredE=23.2 | VerifErr=0.285",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 23.41,
+          "energy_rollout": [
+            23.41,
+            28.77,
+            34.16
+          ],
+          "epistemic": 0.2403,
+          "curiosity": 0.955,
+          "total_cost": 30.821,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=28.8, curiosity=0.96)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 23.52,
+          "energy_rollout": [
+            23.52,
+            28.77,
+            34.14
+          ],
+          "epistemic": 0.2199,
+          "curiosity": 1.183,
+          "total_cost": 77.628,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 23.24,
+          "energy_rollout": [
+            23.24,
+            28.58,
+            33.97
+          ],
+          "epistemic": 0.238,
+          "curiosity": 1.208,
+          "total_cost": 27.389,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=28.6, curiosity=1.21)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 23.62,
+          "energy_rollout": [
+            23.62,
+            28.95,
+            34.35
+          ],
+          "epistemic": 0.204,
+          "curiosity": 1.161,
+          "total_cost": 27.813,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=29.0, curiosity=1.16)."
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "pos": [
+        9,
+        6
+      ],
+      "next_pos": [
+        9,
+        7
+      ],
+      "action": "S",
+      "true_dist": 24,
+      "wm_energy": 21.06,
+      "curiosity": 1.265,
+      "epistemic": 0.2786,
+      "verif_l1": 0.2229,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [9, 7] (E=21.1).",
+      "agent_thought": "At [9, 6], weighing open exits. WM projects S yields lowest future energy (21.1) and fresh value (+1.26). Moving S.",
+      "slm_trace": "State [9, 6] | Choose S -> [9, 7] | PredE=21.1 | VerifErr=0.223",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 21.05,
+          "energy_rollout": [
+            21.05,
+            26.14,
+            31.36
+          ],
+          "epistemic": 0.2767,
+          "curiosity": 1.006,
+          "total_cost": 28.175,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=26.2, curiosity=1.01)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 21.27,
+          "energy_rollout": [
+            21.27,
+            26.12,
+            31.35
+          ],
+          "epistemic": 0.2142,
+          "curiosity": 1.175,
+          "total_cost": 75.07,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 21.06,
+          "energy_rollout": [
+            21.06,
+            26.02,
+            31.25
+          ],
+          "epistemic": 0.2786,
+          "curiosity": 1.265,
+          "total_cost": 24.844,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=26.1, curiosity=1.27)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 21.33,
+          "energy_rollout": [
+            21.33,
+            26.3,
+            31.55
+          ],
+          "epistemic": 0.2045,
+          "curiosity": 1.161,
+          "total_cost": 75.231,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "pos": [
+        9,
+        7
+      ],
+      "next_pos": [
+        9,
+        8
+      ],
+      "action": "S",
+      "true_dist": 25,
+      "wm_energy": 20.54,
+      "curiosity": 1.201,
+      "epistemic": 0.2329,
+      "verif_l1": 0.1796,
+      "signal": "PROCEED",
+      "wm_voice": "Imagined 3 steps ahead: S reduces energy to 20.5 with curiosity +1.20.",
+      "agent_thought": "At [9, 7], weighing open exits. WM projects S yields lowest future energy (20.5) and fresh value (+1.20). Moving S.",
+      "slm_trace": "State [9, 7] | Choose S -> [9, 8] | PredE=20.5 | VerifErr=0.180",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 20.45,
+          "energy_rollout": [
+            20.45,
+            25.4,
+            30.47
+          ],
+          "epistemic": 0.2572,
+          "curiosity": 0.979,
+          "total_cost": 27.463,
+          "signal": "PROCEED",
+          "whisper": "N lowers energy to 25.4 (novelty=0.71); promising path."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 20.74,
+          "energy_rollout": [
+            20.74,
+            25.39,
+            30.46
+          ],
+          "epistemic": 0.2113,
+          "curiosity": 1.171,
+          "total_cost": 74.357,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 20.54,
+          "energy_rollout": [
+            20.54,
+            25.33,
+            30.41
+          ],
+          "epistemic": 0.2329,
+          "curiosity": 1.201,
+          "total_cost": 24.226,
+          "signal": "PROCEED",
+          "whisper": "S lowers energy to 25.4 (novelty=1.00); promising path."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 20.73,
+          "energy_rollout": [
+            20.73,
+            25.54,
+            30.63
+          ],
+          "epistemic": 0.1834,
+          "curiosity": 1.132,
+          "total_cost": 74.502,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "pos": [
+        9,
+        8
+      ],
+      "next_pos": [
+        9,
+        9
+      ],
+      "action": "S",
+      "true_dist": 26,
+      "wm_energy": 22.72,
+      "curiosity": 1.183,
+      "epistemic": 0.2202,
+      "verif_l1": 0.3823,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [9, 9] (E=22.7).",
+      "agent_thought": "At [9, 8], weighing open exits. WM projects S yields lowest future energy (22.7) and fresh value (+1.18). Moving S.",
+      "slm_trace": "State [9, 8] | Choose S -> [9, 9] | PredE=22.7 | VerifErr=0.382",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 22.82,
+          "energy_rollout": [
+            22.82,
+            28.01,
+            33.15
+          ],
+          "epistemic": 0.2423,
+          "curiosity": 0.958,
+          "total_cost": 30.036,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=28.0, curiosity=0.96)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 22.98,
+          "energy_rollout": [
+            22.98,
+            27.99,
+            33.13
+          ],
+          "epistemic": 0.232,
+          "curiosity": 1.2,
+          "total_cost": 76.834,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 22.72,
+          "energy_rollout": [
+            22.72,
+            27.85,
+            32.99
+          ],
+          "epistemic": 0.2202,
+          "curiosity": 1.183,
+          "total_cost": 26.667,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=27.9, curiosity=1.18)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 23.03,
+          "energy_rollout": [
+            23.03,
+            28.16,
+            33.31
+          ],
+          "epistemic": 0.2191,
+          "curiosity": 1.182,
+          "total_cost": 76.985,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "pos": [
+        9,
+        9
+      ],
+      "next_pos": [
+        9,
+        8
+      ],
+      "action": "N",
+      "true_dist": 25,
+      "wm_energy": 20.81,
+      "curiosity": 0.915,
+      "epistemic": 0.2119,
+      "verif_l1": 0.4223,
+      "signal": "PROCEED",
+      "wm_voice": "Imagined 3 steps ahead: N reduces energy to 20.8 with curiosity +0.92.",
+      "agent_thought": "At [9, 9], weighing open exits. WM projects N yields lowest future energy (20.8) and fresh value (+0.92). Moving N.",
+      "slm_trace": "State [9, 9] | Choose N -> [9, 8] | PredE=20.8 | VerifErr=0.422",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 20.81,
+          "energy_rollout": [
+            20.81,
+            26.06,
+            31.37
+          ],
+          "epistemic": 0.2119,
+          "curiosity": 0.915,
+          "total_cost": 28.164,
+          "signal": "PROCEED",
+          "whisper": "N lowers energy to 26.1 (novelty=0.71); promising path."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 20.99,
+          "energy_rollout": [
+            20.99,
+            26.04,
+            31.35
+          ],
+          "epistemic": 0.2026,
+          "curiosity": 1.159,
+          "total_cost": 74.971,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 20.74,
+          "energy_rollout": [
+            20.74,
+            25.9,
+            31.21
+          ],
+          "epistemic": 0.1903,
+          "curiosity": 1.141,
+          "total_cost": 74.811,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 21.05,
+          "energy_rollout": [
+            21.05,
+            26.22,
+            31.54
+          ],
+          "epistemic": 0.1778,
+          "curiosity": 1.124,
+          "total_cost": 75.145,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "pos": [
+        9,
+        8
+      ],
+      "next_pos": [
+        9,
+        9
+      ],
+      "action": "S",
+      "true_dist": 26,
+      "wm_energy": 26.1,
+      "curiosity": 0.93,
+      "epistemic": 0.2222,
+      "verif_l1": 0.6347,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [9, 9] (E=26.1).",
+      "agent_thought": "At [9, 8], weighing open exits. WM projects S yields lowest future energy (26.1) and fresh value (+0.93). Moving S.",
+      "slm_trace": "State [9, 8] | Choose S -> [9, 9] | PredE=26.1 | VerifErr=0.635",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 26.24,
+          "energy_rollout": [
+            26.24,
+            31.49,
+            36.57
+          ],
+          "epistemic": 0.2137,
+          "curiosity": 0.918,
+          "total_cost": 33.515,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=31.4, curiosity=0.92)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 26.42,
+          "energy_rollout": [
+            26.42,
+            31.53,
+            36.59
+          ],
+          "epistemic": 0.2781,
+          "curiosity": 1.264,
+          "total_cost": 80.248,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 26.1,
+          "energy_rollout": [
+            26.1,
+            31.34,
+            36.42
+          ],
+          "epistemic": 0.2222,
+          "curiosity": 0.93,
+          "total_cost": 33.356,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.3, curiosity=0.93)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 26.4,
+          "energy_rollout": [
+            26.4,
+            31.65,
+            36.72
+          ],
+          "epistemic": 0.2737,
+          "curiosity": 1.258,
+          "total_cost": 80.33,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "pos": [
+        9,
+        9
+      ],
+      "next_pos": [
+        9,
+        8
+      ],
+      "action": "N",
+      "true_dist": 25,
+      "wm_energy": 20.81,
+      "curiosity": 0.802,
+      "epistemic": 0.2119,
+      "verif_l1": 0.4223,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N (higher imagined energy / dead-end). Guiding N -> [9, 8] (E=20.8).",
+      "agent_thought": "At [9, 9], weighing open exits. WM projects N yields lowest future energy (20.8) and fresh value (+0.80). Moving N.",
+      "slm_trace": "State [9, 9] | Choose N -> [9, 8] | PredE=20.8 | VerifErr=0.422",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 20.81,
+          "energy_rollout": [
+            20.81,
+            26.06,
+            31.37
+          ],
+          "epistemic": 0.2119,
+          "curiosity": 0.802,
+          "total_cost": 31.277,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=26.1); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 20.99,
+          "energy_rollout": [
+            20.99,
+            26.04,
+            31.35
+          ],
+          "epistemic": 0.2026,
+          "curiosity": 1.159,
+          "total_cost": 74.971,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 20.74,
+          "energy_rollout": [
+            20.74,
+            25.9,
+            31.21
+          ],
+          "epistemic": 0.1903,
+          "curiosity": 1.141,
+          "total_cost": 74.811,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 21.05,
+          "energy_rollout": [
+            21.05,
+            26.22,
+            31.54
+          ],
+          "epistemic": 0.1778,
+          "curiosity": 1.124,
+          "total_cost": 75.145,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "pos": [
+        9,
+        8
+      ],
+      "next_pos": [
+        9,
+        7
+      ],
+      "action": "N",
+      "true_dist": 24,
+      "wm_energy": 26.24,
+      "curiosity": 0.918,
+      "epistemic": 0.2137,
+      "verif_l1": 0.32,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [9, 7] (E=26.2).",
+      "agent_thought": "At [9, 8], weighing open exits. WM projects N yields lowest future energy (26.2) and fresh value (+0.92). Moving N.",
+      "slm_trace": "State [9, 8] | Choose N -> [9, 7] | PredE=26.2 | VerifErr=0.320",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 26.24,
+          "energy_rollout": [
+            26.24,
+            31.49,
+            36.57
+          ],
+          "epistemic": 0.2137,
+          "curiosity": 0.918,
+          "total_cost": 33.515,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=31.4, curiosity=0.92)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 26.42,
+          "energy_rollout": [
+            26.42,
+            31.53,
+            36.59
+          ],
+          "epistemic": 0.2781,
+          "curiosity": 1.264,
+          "total_cost": 80.248,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 26.1,
+          "energy_rollout": [
+            26.1,
+            31.34,
+            36.42
+          ],
+          "epistemic": 0.2222,
+          "curiosity": 0.816,
+          "total_cost": 36.47,
+          "signal": "STOP",
+          "whisper": "S revisits explored corridor (E=31.3); turn back."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 26.4,
+          "energy_rollout": [
+            26.4,
+            31.65,
+            36.72
+          ],
+          "epistemic": 0.2737,
+          "curiosity": 1.258,
+          "total_cost": 80.33,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "pos": [
+        9,
+        7
+      ],
+      "next_pos": [
+        9,
+        6
+      ],
+      "action": "N",
+      "true_dist": 23,
+      "wm_energy": 24.53,
+      "curiosity": 0.951,
+      "epistemic": 0.2371,
+      "verif_l1": 0.2704,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [9, 6] (E=24.5).",
+      "agent_thought": "At [9, 7], weighing open exits. WM projects N yields lowest future energy (24.5) and fresh value (+0.95). Moving N.",
+      "slm_trace": "State [9, 7] | Choose N -> [9, 6] | PredE=24.5 | VerifErr=0.270",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 24.53,
+          "energy_rollout": [
+            24.53,
+            29.82,
+            35.0
+          ],
+          "epistemic": 0.2371,
+          "curiosity": 0.951,
+          "total_cost": 31.833,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=29.8, curiosity=0.95)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 24.66,
+          "energy_rollout": [
+            24.66,
+            29.83,
+            35.01
+          ],
+          "epistemic": 0.255,
+          "curiosity": 1.232,
+          "total_cost": 78.604,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 24.36,
+          "energy_rollout": [
+            24.36,
+            29.65,
+            34.84
+          ],
+          "epistemic": 0.2253,
+          "curiosity": 0.753,
+          "total_cost": 37.864,
+          "signal": "STOP",
+          "whisper": "S revisits explored corridor (E=29.6); turn back."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 24.71,
+          "energy_rollout": [
+            24.71,
+            29.99,
+            35.18
+          ],
+          "epistemic": 0.2428,
+          "curiosity": 1.215,
+          "total_cost": 78.746,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "pos": [
+        9,
+        6
+      ],
+      "next_pos": [
+        9,
+        5
+      ],
+      "action": "N",
+      "true_dist": 22,
+      "wm_energy": 24.5,
+      "curiosity": 0.983,
+      "epistemic": 0.26,
+      "verif_l1": 0.1747,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [9, 5] (E=24.5).",
+      "agent_thought": "At [9, 6], weighing open exits. WM projects N yields lowest future energy (24.5) and fresh value (+0.98). Moving N.",
+      "slm_trace": "State [9, 6] | Choose N -> [9, 5] | PredE=24.5 | VerifErr=0.175",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 24.5,
+          "energy_rollout": [
+            24.5,
+            29.83,
+            35.13
+          ],
+          "epistemic": 0.26,
+          "curiosity": 0.983,
+          "total_cost": 31.839,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=29.8, curiosity=0.98)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 24.61,
+          "energy_rollout": [
+            24.61,
+            29.85,
+            35.14
+          ],
+          "epistemic": 0.2471,
+          "curiosity": 1.221,
+          "total_cost": 78.642,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 24.31,
+          "energy_rollout": [
+            24.31,
+            29.65,
+            34.95
+          ],
+          "epistemic": 0.2586,
+          "curiosity": 0.867,
+          "total_cost": 34.77,
+          "signal": "STOP",
+          "whisper": "S revisits explored corridor (E=29.6); turn back."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 24.7,
+          "energy_rollout": [
+            24.7,
+            30.02,
+            35.33
+          ],
+          "epistemic": 0.2402,
+          "curiosity": 1.211,
+          "total_cost": 78.805,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "pos": [
+        9,
+        5
+      ],
+      "next_pos": [
+        8,
+        5
+      ],
+      "action": "W",
+      "true_dist": 21,
+      "wm_energy": 26.96,
+      "curiosity": 1.22,
+      "epistemic": 0.2464,
+      "verif_l1": 0.6849,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S,W (higher imagined energy / dead-end). Guiding W -> [8, 5] (E=27.0).",
+      "agent_thought": "At [9, 5], weighing open exits. WM projects W yields lowest future energy (27.0) and fresh value (+1.22). Moving W.",
+      "slm_trace": "State [9, 5] | Choose W -> [8, 5] | PredE=27.0 | VerifErr=0.685",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            9,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 26.78,
+          "energy_rollout": [
+            26.78,
+            32.14,
+            37.39
+          ],
+          "epistemic": 0.2055,
+          "curiosity": 0.906,
+          "total_cost": 34.195,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=32.1, curiosity=0.91)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            10,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 26.94,
+          "energy_rollout": [
+            26.94,
+            32.19,
+            37.43
+          ],
+          "epistemic": 0.2494,
+          "curiosity": 1.224,
+          "total_cost": 80.96,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            9,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 26.6,
+          "energy_rollout": [
+            26.6,
+            31.98,
+            37.23
+          ],
+          "epistemic": 0.2075,
+          "curiosity": 0.796,
+          "total_cost": 37.142,
+          "signal": "STOP",
+          "whisper": "S revisits explored corridor (E=31.9); turn back."
+        },
+        {
+          "dir": "W",
+          "target": [
+            8,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 26.96,
+          "energy_rollout": [
+            26.96,
+            32.33,
+            37.58
+          ],
+          "epistemic": 0.2464,
+          "curiosity": 1.22,
+          "total_cost": 31.066,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=32.3, curiosity=1.22)."
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "pos": [
+        8,
+        5
+      ],
+      "next_pos": [
+        7,
+        5
+      ],
+      "action": "W",
+      "true_dist": 20,
+      "wm_energy": 23.43,
+      "curiosity": 1.144,
+      "epistemic": 0.1919,
+      "verif_l1": 0.2585,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [7, 5] (E=23.4).",
+      "agent_thought": "At [8, 5], weighing open exits. WM projects W yields lowest future energy (23.4) and fresh value (+1.14). Moving W.",
+      "slm_trace": "State [8, 5] | Choose W -> [7, 5] | PredE=23.4 | VerifErr=0.258",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            8,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 23.21,
+          "energy_rollout": [
+            23.21,
+            28.44,
+            33.94
+          ],
+          "epistemic": 0.2675,
+          "curiosity": 1.25,
+          "total_cost": 77.279,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            9,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 23.53,
+          "energy_rollout": [
+            23.53,
+            28.49,
+            34.0
+          ],
+          "epistemic": 0.1951,
+          "curiosity": 0.778,
+          "total_cost": 33.892,
+          "signal": "STOP",
+          "whisper": "E revisits explored corridor (E=28.7); turn back."
+        },
+        {
+          "dir": "S",
+          "target": [
+            8,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 23.33,
+          "energy_rollout": [
+            23.33,
+            28.41,
+            33.91
+          ],
+          "epistemic": 0.2902,
+          "curiosity": 1.281,
+          "total_cost": 77.271,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            7,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 23.43,
+          "energy_rollout": [
+            23.43,
+            28.57,
+            34.09
+          ],
+          "epistemic": 0.1919,
+          "curiosity": 1.144,
+          "total_cost": 27.551,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=28.7, curiosity=1.14)."
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "pos": [
+        7,
+        5
+      ],
+      "next_pos": [
+        7,
+        6
+      ],
+      "action": "S",
+      "true_dist": 19,
+      "wm_energy": 24.44,
+      "curiosity": 1.132,
+      "epistemic": 0.1838,
+      "verif_l1": 0.3694,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding S -> [7, 6] (E=24.4).",
+      "agent_thought": "At [7, 5], weighing open exits. WM projects S yields lowest future energy (24.4) and fresh value (+1.13). Moving S.",
+      "slm_trace": "State [7, 5] | Choose S -> [7, 6] | PredE=24.4 | VerifErr=0.369",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 24.46,
+          "energy_rollout": [
+            24.46,
+            30.04,
+            35.78
+          ],
+          "epistemic": 0.1718,
+          "curiosity": 1.116,
+          "total_cost": 78.974,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 24.64,
+          "energy_rollout": [
+            24.64,
+            30.08,
+            35.81
+          ],
+          "epistemic": 0.1969,
+          "curiosity": 0.894,
+          "total_cost": 32.282,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=30.2, curiosity=0.89)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 24.44,
+          "energy_rollout": [
+            24.44,
+            29.95,
+            35.69
+          ],
+          "epistemic": 0.1838,
+          "curiosity": 1.132,
+          "total_cost": 28.896,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=30.0, curiosity=1.13)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 24.62,
+          "energy_rollout": [
+            24.62,
+            30.17,
+            35.93
+          ],
+          "epistemic": 0.2017,
+          "curiosity": 1.157,
+          "total_cost": 79.085,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "pos": [
+        7,
+        6
+      ],
+      "next_pos": [
+        7,
+        7
+      ],
+      "action": "S",
+      "true_dist": 18,
+      "wm_energy": 22.15,
+      "curiosity": 1.139,
+      "epistemic": 0.1888,
+      "verif_l1": 0.2507,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [7, 7] (E=22.1).",
+      "agent_thought": "At [7, 6], weighing open exits. WM projects S yields lowest future energy (22.1) and fresh value (+1.14). Moving S.",
+      "slm_trace": "State [7, 6] | Choose S -> [7, 7] | PredE=22.1 | VerifErr=0.251",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 21.99,
+          "energy_rollout": [
+            21.99,
+            27.57,
+            33.29
+          ],
+          "epistemic": 0.1605,
+          "curiosity": 0.843,
+          "total_cost": 29.776,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=27.6, curiosity=0.84)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 22.26,
+          "energy_rollout": [
+            22.26,
+            27.69,
+            33.42
+          ],
+          "epistemic": 0.1783,
+          "curiosity": 1.125,
+          "total_cost": 76.667,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 22.15,
+          "energy_rollout": [
+            22.15,
+            27.63,
+            33.36
+          ],
+          "epistemic": 0.1888,
+          "curiosity": 1.139,
+          "total_cost": 26.575,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=27.7, curiosity=1.14)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 22.24,
+          "energy_rollout": [
+            22.24,
+            27.78,
+            33.54
+          ],
+          "epistemic": 0.2277,
+          "curiosity": 1.194,
+          "total_cost": 76.66,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "pos": [
+        7,
+        7
+      ],
+      "next_pos": [
+        7,
+        8
+      ],
+      "action": "S",
+      "true_dist": 17,
+      "wm_energy": 21.97,
+      "curiosity": 1.093,
+      "epistemic": 0.1558,
+      "verif_l1": 0.1392,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [7, 8] (E=22.0).",
+      "agent_thought": "At [7, 7], weighing open exits. WM projects S yields lowest future energy (22.0) and fresh value (+1.09). Moving S.",
+      "slm_trace": "State [7, 7] | Choose S -> [7, 8] | PredE=22.0 | VerifErr=0.139",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 21.73,
+          "energy_rollout": [
+            21.73,
+            27.4,
+            33.16
+          ],
+          "epistemic": 0.1368,
+          "curiosity": 0.81,
+          "total_cost": 29.618,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=27.4, curiosity=0.81)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 22.05,
+          "energy_rollout": [
+            22.05,
+            27.58,
+            33.36
+          ],
+          "epistemic": 0.1553,
+          "curiosity": 1.092,
+          "total_cost": 76.569,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 21.97,
+          "energy_rollout": [
+            21.97,
+            27.54,
+            33.32
+          ],
+          "epistemic": 0.1558,
+          "curiosity": 1.093,
+          "total_cost": 26.517,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=27.6, curiosity=1.09)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 22.01,
+          "energy_rollout": [
+            22.01,
+            27.63,
+            33.44
+          ],
+          "epistemic": 0.1876,
+          "curiosity": 1.138,
+          "total_cost": 76.555,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "pos": [
+        7,
+        8
+      ],
+      "next_pos": [
+        7,
+        9
+      ],
+      "action": "S",
+      "true_dist": 16,
+      "wm_energy": 23.87,
+      "curiosity": 1.139,
+      "epistemic": 0.1888,
+      "verif_l1": 0.2471,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [7, 9] (E=23.9).",
+      "agent_thought": "At [7, 8], weighing open exits. WM projects S yields lowest future energy (23.9) and fresh value (+1.14). Moving S.",
+      "slm_trace": "State [7, 8] | Choose S -> [7, 9] | PredE=23.9 | VerifErr=0.247",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 23.86,
+          "energy_rollout": [
+            23.86,
+            29.58,
+            35.46
+          ],
+          "epistemic": 0.1723,
+          "curiosity": 0.86,
+          "total_cost": 31.771,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=29.6, curiosity=0.86)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 23.98,
+          "energy_rollout": [
+            23.98,
+            29.61,
+            35.48
+          ],
+          "epistemic": 0.2011,
+          "curiosity": 1.157,
+          "total_cost": 78.533,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 23.87,
+          "energy_rollout": [
+            23.87,
+            29.55,
+            35.42
+          ],
+          "epistemic": 0.1888,
+          "curiosity": 1.139,
+          "total_cost": 28.473,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=29.6, curiosity=1.14)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 23.96,
+          "energy_rollout": [
+            23.96,
+            29.69,
+            35.58
+          ],
+          "epistemic": 0.1935,
+          "curiosity": 1.146,
+          "total_cost": 78.598,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "pos": [
+        7,
+        9
+      ],
+      "next_pos": [
+        6,
+        9
+      ],
+      "action": "W",
+      "true_dist": 15,
+      "wm_energy": 21.67,
+      "curiosity": 1.163,
+      "epistemic": 0.2059,
+      "verif_l1": 0.4342,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,W (higher imagined energy / dead-end). Guiding W -> [6, 9] (E=21.7).",
+      "agent_thought": "At [7, 9], weighing open exits. WM projects W yields lowest future energy (21.7) and fresh value (+1.16). Moving W.",
+      "slm_trace": "State [7, 9] | Choose W -> [6, 9] | PredE=21.7 | VerifErr=0.434",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 21.55,
+          "energy_rollout": [
+            21.55,
+            27.23,
+            33.04
+          ],
+          "epistemic": 0.1747,
+          "curiosity": 0.863,
+          "total_cost": 29.408,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=27.3, curiosity=0.86)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 21.75,
+          "energy_rollout": [
+            21.75,
+            27.29,
+            33.1
+          ],
+          "epistemic": 0.185,
+          "curiosity": 1.134,
+          "total_cost": 76.247,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 21.64,
+          "energy_rollout": [
+            21.64,
+            27.22,
+            33.03
+          ],
+          "epistemic": 0.1828,
+          "curiosity": 1.131,
+          "total_cost": 76.163,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 21.67,
+          "energy_rollout": [
+            21.67,
+            27.31,
+            33.13
+          ],
+          "epistemic": 0.2059,
+          "curiosity": 1.163,
+          "total_cost": 26.205,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=27.4, curiosity=1.16)."
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "pos": [
+        6,
+        9
+      ],
+      "next_pos": [
+        5,
+        9
+      ],
+      "action": "W",
+      "true_dist": 14,
+      "wm_energy": 24.27,
+      "curiosity": 1.227,
+      "epistemic": 0.2515,
+      "verif_l1": 0.4672,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [5, 9] (E=24.3).",
+      "agent_thought": "At [6, 9], weighing open exits. WM projects W yields lowest future energy (24.3) and fresh value (+1.23). Moving W.",
+      "slm_trace": "State [6, 9] | Choose W -> [5, 9] | PredE=24.3 | VerifErr=0.467",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            6,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 24.12,
+          "energy_rollout": [
+            24.12,
+            29.8,
+            35.3
+          ],
+          "epistemic": 0.2547,
+          "curiosity": 1.232,
+          "total_cost": 78.509,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            7,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 24.31,
+          "energy_rollout": [
+            24.31,
+            29.92,
+            35.41
+          ],
+          "epistemic": 0.2415,
+          "curiosity": 0.957,
+          "total_cost": 31.921,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=29.9, curiosity=0.96)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            6,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 23.98,
+          "energy_rollout": [
+            23.98,
+            29.72,
+            35.22
+          ],
+          "epistemic": 0.3063,
+          "curiosity": 1.304,
+          "total_cost": 78.336,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            5,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 24.27,
+          "energy_rollout": [
+            24.27,
+            29.98,
+            35.48
+          ],
+          "epistemic": 0.2515,
+          "curiosity": 1.227,
+          "total_cost": 28.682,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=29.9, curiosity=1.23)."
+        }
+      ]
+    },
+    {
+      "step": 33,
+      "pos": [
+        5,
+        9
+      ],
+      "next_pos": [
+        4,
+        9
+      ],
+      "action": "W",
+      "true_dist": 13,
+      "wm_energy": 22.71,
+      "curiosity": 1.217,
+      "epistemic": 0.244,
+      "verif_l1": 0.2218,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [4, 9] (E=22.7).",
+      "agent_thought": "At [5, 9], weighing open exits. WM projects W yields lowest future energy (22.7) and fresh value (+1.22). Moving W.",
+      "slm_trace": "State [5, 9] | Choose W -> [4, 9] | PredE=22.7 | VerifErr=0.222",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 22.64,
+          "energy_rollout": [
+            22.64,
+            28.52,
+            34.3
+          ],
+          "epistemic": 0.2414,
+          "curiosity": 1.213,
+          "total_cost": 77.274,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 22.81,
+          "energy_rollout": [
+            22.81,
+            28.64,
+            34.42
+          ],
+          "epistemic": 0.207,
+          "curiosity": 0.908,
+          "total_cost": 30.717,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=28.6, curiosity=0.91)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 22.63,
+          "energy_rollout": [
+            22.63,
+            28.52,
+            34.3
+          ],
+          "epistemic": 0.2805,
+          "curiosity": 1.268,
+          "total_cost": 77.217,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 22.71,
+          "energy_rollout": [
+            22.71,
+            28.62,
+            34.36
+          ],
+          "epistemic": 0.244,
+          "curiosity": 1.217,
+          "total_cost": 27.345,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=28.6, curiosity=1.22)."
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "pos": [
+        4,
+        9
+      ],
+      "next_pos": [
+        3,
+        9
+      ],
+      "action": "W",
+      "true_dist": 12,
+      "wm_energy": 23.87,
+      "curiosity": 1.184,
+      "epistemic": 0.2208,
+      "verif_l1": 0.1968,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [3, 9] (E=23.9).",
+      "agent_thought": "At [4, 9], weighing open exits. WM projects W yields lowest future energy (23.9) and fresh value (+1.18). Moving W.",
+      "slm_trace": "State [4, 9] | Choose W -> [3, 9] | PredE=23.9 | VerifErr=0.197",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            4,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 23.89,
+          "energy_rollout": [
+            23.89,
+            29.63,
+            35.14
+          ],
+          "epistemic": 0.236,
+          "curiosity": 1.205,
+          "total_cost": 78.347,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            5,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 24.09,
+          "energy_rollout": [
+            24.09,
+            29.86,
+            35.38
+          ],
+          "epistemic": 0.2081,
+          "curiosity": 0.91,
+          "total_cost": 31.866,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=29.8, curiosity=0.91)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            4,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 24.05,
+          "energy_rollout": [
+            24.05,
+            29.83,
+            35.35
+          ],
+          "epistemic": 0.2684,
+          "curiosity": 1.251,
+          "total_cost": 78.491,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            3,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 23.87,
+          "energy_rollout": [
+            23.87,
+            29.67,
+            35.17
+          ],
+          "epistemic": 0.2208,
+          "curiosity": 1.184,
+          "total_cost": 28.385,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=29.6, curiosity=1.18)."
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "pos": [
+        3,
+        9
+      ],
+      "next_pos": [
+        3,
+        8
+      ],
+      "action": "N",
+      "true_dist": 13,
+      "wm_energy": 23.92,
+      "curiosity": 1.188,
+      "epistemic": 0.2235,
+      "verif_l1": 0.5483,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,E,W (higher imagined energy / dead-end). Guiding N -> [3, 8] (E=23.9).",
+      "agent_thought": "At [3, 9], weighing open exits. WM projects N yields lowest future energy (23.9) and fresh value (+1.19). Moving N.",
+      "slm_trace": "State [3, 9] | Choose N -> [3, 8] | PredE=23.9 | VerifErr=0.548",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 23.92,
+          "energy_rollout": [
+            23.92,
+            29.7,
+            35.25
+          ],
+          "epistemic": 0.2235,
+          "curiosity": 1.188,
+          "total_cost": 28.434,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=29.6, curiosity=1.19)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 24.13,
+          "energy_rollout": [
+            24.13,
+            29.91,
+            35.46
+          ],
+          "epistemic": 0.2164,
+          "curiosity": 0.922,
+          "total_cost": 31.912,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=29.8, curiosity=0.92)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 23.99,
+          "energy_rollout": [
+            23.99,
+            29.81,
+            35.36
+          ],
+          "epistemic": 0.2698,
+          "curiosity": 1.253,
+          "total_cost": 78.471,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 23.97,
+          "energy_rollout": [
+            23.97,
+            29.8,
+            35.33
+          ],
+          "epistemic": 0.2193,
+          "curiosity": 1.182,
+          "total_cost": 28.518,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=29.7, curiosity=1.18)."
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "pos": [
+        3,
+        8
+      ],
+      "next_pos": [
+        3,
+        7
+      ],
+      "action": "N",
+      "true_dist": 14,
+      "wm_energy": 22.68,
+      "curiosity": 1.082,
+      "epistemic": 0.148,
+      "verif_l1": 0.2666,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [3, 7] (E=22.7).",
+      "agent_thought": "At [3, 8], weighing open exits. WM projects N yields lowest future energy (22.7) and fresh value (+1.08). Moving N.",
+      "slm_trace": "State [3, 8] | Choose N -> [3, 7] | PredE=22.7 | VerifErr=0.267",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 22.68,
+          "energy_rollout": [
+            22.68,
+            28.4,
+            33.98
+          ],
+          "epistemic": 0.148,
+          "curiosity": 1.082,
+          "total_cost": 27.27,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=28.4, curiosity=1.08)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 22.65,
+          "energy_rollout": [
+            22.65,
+            28.47,
+            34.12
+          ],
+          "epistemic": 0.2184,
+          "curiosity": 1.181,
+          "total_cost": 77.232,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 22.76,
+          "energy_rollout": [
+            22.76,
+            28.57,
+            34.19
+          ],
+          "epistemic": 0.1773,
+          "curiosity": 0.867,
+          "total_cost": 30.642,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=28.5, curiosity=0.87)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 22.51,
+          "energy_rollout": [
+            22.51,
+            28.27,
+            33.82
+          ],
+          "epistemic": 0.1693,
+          "curiosity": 1.112,
+          "total_cost": 77.09,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 37,
+      "pos": [
+        3,
+        7
+      ],
+      "next_pos": [
+        4,
+        7
+      ],
+      "action": "E",
+      "true_dist": 15,
+      "wm_energy": 23.27,
+      "curiosity": 1.184,
+      "epistemic": 0.221,
+      "verif_l1": 0.3104,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding E -> [4, 7] (E=23.3).",
+      "agent_thought": "At [3, 7], weighing open exits. WM projects E yields lowest future energy (23.3) and fresh value (+1.18). Moving E.",
+      "slm_trace": "State [3, 7] | Choose E -> [4, 7] | PredE=23.3 | VerifErr=0.310",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 23.74,
+          "energy_rollout": [
+            23.74,
+            29.91,
+            36.17
+          ],
+          "epistemic": 0.1906,
+          "curiosity": 1.142,
+          "total_cost": 78.801,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 23.27,
+          "energy_rollout": [
+            23.27,
+            29.35,
+            35.69
+          ],
+          "epistemic": 0.221,
+          "curiosity": 1.184,
+          "total_cost": 28.254,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=29.4, curiosity=1.18)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 23.51,
+          "energy_rollout": [
+            23.51,
+            29.65,
+            35.96
+          ],
+          "epistemic": 0.2016,
+          "curiosity": 0.901,
+          "total_cost": 31.807,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=29.7, curiosity=0.90)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 23.71,
+          "energy_rollout": [
+            23.71,
+            29.87,
+            36.09
+          ],
+          "epistemic": 0.2399,
+          "curiosity": 1.211,
+          "total_cost": 78.678,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 38,
+      "pos": [
+        4,
+        7
+      ],
+      "next_pos": [
+        5,
+        7
+      ],
+      "action": "E",
+      "true_dist": 16,
+      "wm_energy": 18.04,
+      "curiosity": 1.278,
+      "epistemic": 0.2879,
+      "verif_l1": 0.2303,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [5, 7] (E=18.0).",
+      "agent_thought": "At [4, 7], weighing open exits. WM projects E yields lowest future energy (18.0) and fresh value (+1.28). Moving E.",
+      "slm_trace": "State [4, 7] | Choose E -> [5, 7] | PredE=18.0 | VerifErr=0.230",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            4,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 18.88,
+          "energy_rollout": [
+            18.88,
+            25.52,
+            32.43
+          ],
+          "epistemic": 0.3549,
+          "curiosity": 1.372,
+          "total_cost": 74.236,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            5,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 18.04,
+          "energy_rollout": [
+            18.04,
+            24.47,
+            31.47
+          ],
+          "epistemic": 0.2879,
+          "curiosity": 1.278,
+          "total_cost": 23.379,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=24.7, curiosity=1.28)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            4,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 18.52,
+          "energy_rollout": [
+            18.52,
+            25.09,
+            32.06
+          ],
+          "epistemic": 0.3251,
+          "curiosity": 1.33,
+          "total_cost": 73.892,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            3,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 19.01,
+          "energy_rollout": [
+            19.01,
+            25.63,
+            32.48
+          ],
+          "epistemic": 0.1994,
+          "curiosity": 0.898,
+          "total_cost": 27.807,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=25.7, curiosity=0.90)."
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "pos": [
+        5,
+        7
+      ],
+      "next_pos": [
+        5,
+        6
+      ],
+      "action": "N",
+      "true_dist": 17,
+      "wm_energy": 25.01,
+      "curiosity": 1.16,
+      "epistemic": 0.2035,
+      "verif_l1": 0.2079,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,W (higher imagined energy / dead-end). Guiding N -> [5, 6] (E=25.0).",
+      "agent_thought": "At [5, 7], weighing open exits. WM projects N yields lowest future energy (25.0) and fresh value (+1.16). Moving N.",
+      "slm_trace": "State [5, 7] | Choose N -> [5, 6] | PredE=25.0 | VerifErr=0.208",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 25.01,
+          "energy_rollout": [
+            25.01,
+            31.67,
+            37.34
+          ],
+          "epistemic": 0.2035,
+          "curiosity": 1.16,
+          "total_cost": 30.177,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=31.3, curiosity=1.16)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 24.06,
+          "energy_rollout": [
+            24.06,
+            30.84,
+            36.9
+          ],
+          "epistemic": 0.192,
+          "curiosity": 1.144,
+          "total_cost": 79.455,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 24.46,
+          "energy_rollout": [
+            24.46,
+            31.29,
+            37.2
+          ],
+          "epistemic": 0.1947,
+          "curiosity": 1.148,
+          "total_cost": 79.837,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 24.74,
+          "energy_rollout": [
+            24.74,
+            31.38,
+            37.06
+          ],
+          "epistemic": 0.1413,
+          "curiosity": 0.816,
+          "total_cost": 33.242,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=31.1, curiosity=0.82)."
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "pos": [
+        5,
+        6
+      ],
+      "next_pos": [
+        5,
+        5
+      ],
+      "action": "N",
+      "true_dist": 18,
+      "wm_energy": 24.88,
+      "curiosity": 1.072,
+      "epistemic": 0.1407,
+      "verif_l1": 0.2593,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [5, 5] (E=24.9).",
+      "agent_thought": "At [5, 6], weighing open exits. WM projects N yields lowest future energy (24.9) and fresh value (+1.07). Moving N.",
+      "slm_trace": "State [5, 6] | Choose N -> [5, 5] | PredE=24.9 | VerifErr=0.259",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 24.88,
+          "energy_rollout": [
+            24.88,
+            30.78,
+            36.27
+          ],
+          "epistemic": 0.1407,
+          "curiosity": 1.072,
+          "total_cost": 29.572,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=30.6, curiosity=1.07)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 24.55,
+          "energy_rollout": [
+            24.55,
+            30.6,
+            36.35
+          ],
+          "epistemic": 0.2244,
+          "curiosity": 1.189,
+          "total_cost": 79.307,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 24.78,
+          "energy_rollout": [
+            24.78,
+            30.85,
+            36.54
+          ],
+          "epistemic": 0.1855,
+          "curiosity": 0.878,
+          "total_cost": 32.846,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=30.7, curiosity=0.88)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 24.63,
+          "energy_rollout": [
+            24.63,
+            30.57,
+            36.04
+          ],
+          "epistemic": 0.2484,
+          "curiosity": 1.223,
+          "total_cost": 79.19,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "pos": [
+        5,
+        5
+      ],
+      "next_pos": [
+        5,
+        4
+      ],
+      "action": "N",
+      "true_dist": 19,
+      "wm_energy": 21.19,
+      "curiosity": 1.107,
+      "epistemic": 0.166,
+      "verif_l1": 0.1867,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [5, 4] (E=21.2).",
+      "agent_thought": "At [5, 5], weighing open exits. WM projects N yields lowest future energy (21.2) and fresh value (+1.11). Moving N.",
+      "slm_trace": "State [5, 5] | Choose N -> [5, 4] | PredE=21.2 | VerifErr=0.187",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 21.19,
+          "energy_rollout": [
+            21.19,
+            27.22,
+            33.34
+          ],
+          "epistemic": 0.166,
+          "curiosity": 1.107,
+          "total_cost": 26.146,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=27.3, curiosity=1.11)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 20.86,
+          "energy_rollout": [
+            20.86,
+            26.81,
+            32.97
+          ],
+          "epistemic": 0.2072,
+          "curiosity": 1.165,
+          "total_cost": 75.716,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 21.06,
+          "energy_rollout": [
+            21.06,
+            27.07,
+            33.21
+          ],
+          "epistemic": 0.2076,
+          "curiosity": 0.909,
+          "total_cost": 29.204,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=27.1, curiosity=0.91)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 21.17,
+          "energy_rollout": [
+            21.17,
+            27.19,
+            33.28
+          ],
+          "epistemic": 0.1828,
+          "curiosity": 1.131,
+          "total_cost": 76.082,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 42,
+      "pos": [
+        5,
+        4
+      ],
+      "next_pos": [
+        5,
+        3
+      ],
+      "action": "N",
+      "true_dist": 20,
+      "wm_energy": 22.65,
+      "curiosity": 1.107,
+      "epistemic": 0.1659,
+      "verif_l1": 0.1735,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [5, 3] (E=22.6).",
+      "agent_thought": "At [5, 4], weighing open exits. WM projects N yields lowest future energy (22.6) and fresh value (+1.11). Moving N.",
+      "slm_trace": "State [5, 4] | Choose N -> [5, 3] | PredE=22.6 | VerifErr=0.173",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 22.65,
+          "energy_rollout": [
+            22.65,
+            28.84,
+            34.9
+          ],
+          "epistemic": 0.1659,
+          "curiosity": 1.107,
+          "total_cost": 27.689,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=28.8, curiosity=1.11)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 22.26,
+          "energy_rollout": [
+            22.26,
+            28.44,
+            34.61
+          ],
+          "epistemic": 0.2473,
+          "curiosity": 1.221,
+          "total_cost": 77.214,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 22.47,
+          "energy_rollout": [
+            22.47,
+            28.7,
+            34.83
+          ],
+          "epistemic": 0.2254,
+          "curiosity": 0.934,
+          "total_cost": 30.728,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=28.7, curiosity=0.93)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 22.52,
+          "energy_rollout": [
+            22.52,
+            28.7,
+            34.74
+          ],
+          "epistemic": 0.2651,
+          "curiosity": 1.246,
+          "total_cost": 77.41,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 43,
+      "pos": [
+        5,
+        3
+      ],
+      "next_pos": [
+        6,
+        3
+      ],
+      "action": "E",
+      "true_dist": 21,
+      "wm_energy": 24.46,
+      "curiosity": 1.175,
+      "epistemic": 0.2145,
+      "verif_l1": 0.2867,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding E -> [6, 3] (E=24.5).",
+      "agent_thought": "At [5, 3], weighing open exits. WM projects E yields lowest future energy (24.5) and fresh value (+1.18). Moving E.",
+      "slm_trace": "State [5, 3] | Choose E -> [6, 3] | PredE=24.5 | VerifErr=0.287",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 24.79,
+          "energy_rollout": [
+            24.79,
+            30.81,
+            36.79
+          ],
+          "epistemic": 0.1787,
+          "curiosity": 1.125,
+          "total_cost": 79.668,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 24.46,
+          "energy_rollout": [
+            24.46,
+            30.45,
+            36.51
+          ],
+          "epistemic": 0.2145,
+          "curiosity": 1.175,
+          "total_cost": 29.299,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=30.5, curiosity=1.18)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 24.65,
+          "energy_rollout": [
+            24.65,
+            30.68,
+            36.71
+          ],
+          "epistemic": 0.1985,
+          "curiosity": 0.897,
+          "total_cost": 32.782,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=30.7, curiosity=0.90)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 24.68,
+          "energy_rollout": [
+            24.68,
+            30.7,
+            36.66
+          ],
+          "epistemic": 0.2423,
+          "curiosity": 1.214,
+          "total_cost": 79.469,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 44,
+      "pos": [
+        6,
+        3
+      ],
+      "next_pos": [
+        7,
+        3
+      ],
+      "action": "E",
+      "true_dist": 22,
+      "wm_energy": 26.45,
+      "curiosity": 1.179,
+      "epistemic": 0.2168,
+      "verif_l1": 0.1746,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [7, 3] (E=26.4).",
+      "agent_thought": "At [6, 3], weighing open exits. WM projects E yields lowest future energy (26.4) and fresh value (+1.18). Moving E.",
+      "slm_trace": "State [6, 3] | Choose E -> [7, 3] | PredE=26.4 | VerifErr=0.175",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            6,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 27.17,
+          "energy_rollout": [
+            27.17,
+            32.81,
+            37.57
+          ],
+          "epistemic": 0.3663,
+          "curiosity": 1.388,
+          "total_cost": 81.13,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            7,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 26.45,
+          "energy_rollout": [
+            26.45,
+            32.36,
+            37.42
+          ],
+          "epistemic": 0.2168,
+          "curiosity": 1.179,
+          "total_cost": 30.899,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=32.1, curiosity=1.18)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            6,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 26.83,
+          "energy_rollout": [
+            26.83,
+            32.73,
+            37.68
+          ],
+          "epistemic": 0.3655,
+          "curiosity": 1.387,
+          "total_cost": 81.028,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            5,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 26.76,
+          "energy_rollout": [
+            26.76,
+            32.47,
+            37.26
+          ],
+          "epistemic": 0.1717,
+          "curiosity": 0.859,
+          "total_cost": 34.302,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=32.2, curiosity=0.86)."
+        }
+      ]
+    },
+    {
+      "step": 45,
+      "pos": [
+        7,
+        3
+      ],
+      "next_pos": [
+        6,
+        3
+      ],
+      "action": "W",
+      "true_dist": 21,
+      "wm_energy": 33.05,
+      "curiosity": 0.835,
+      "epistemic": 0.1544,
+      "verif_l1": 0.1497,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,W (higher imagined energy / dead-end). Guiding W -> [6, 3] (E=33.0).",
+      "agent_thought": "At [7, 3], weighing open exits. WM projects W yields lowest future energy (33.0) and fresh value (+0.83). Moving W.",
+      "slm_trace": "State [7, 3] | Choose W -> [6, 3] | PredE=33.0 | VerifErr=0.150",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            7,
+            2
+          ],
+          "is_wall": false,
+          "energy_1": 33.66,
+          "energy_rollout": [
+            33.66,
+            36.58,
+            39.54
+          ],
+          "epistemic": 0.1903,
+          "curiosity": 0.885,
+          "total_cost": 38.709,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=36.6, curiosity=0.89)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            8,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 33.08,
+          "energy_rollout": [
+            33.08,
+            36.54,
+            39.6
+          ],
+          "epistemic": 0.1393,
+          "curiosity": 1.07,
+          "total_cost": 85.338,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            7,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 33.73,
+          "energy_rollout": [
+            33.73,
+            37.0,
+            40.0
+          ],
+          "epistemic": 0.1775,
+          "curiosity": 1.124,
+          "total_cost": 85.788,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            6,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 33.05,
+          "energy_rollout": [
+            33.05,
+            36.27,
+            39.2
+          ],
+          "epistemic": 0.1544,
+          "curiosity": 0.835,
+          "total_cost": 38.337,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=36.2, curiosity=0.83)."
+        }
+      ]
+    },
+    {
+      "step": 46,
+      "pos": [
+        6,
+        3
+      ],
+      "next_pos": [
+        5,
+        3
+      ],
+      "action": "W",
+      "true_dist": 20,
+      "wm_energy": 31.6,
+      "curiosity": 0.879,
+      "epistemic": 0.1859,
+      "verif_l1": 0.2482,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [5, 3] (E=31.6).",
+      "agent_thought": "At [6, 3], weighing open exits. WM projects W yields lowest future energy (31.6) and fresh value (+0.88). Moving W.",
+      "slm_trace": "State [6, 3] | Choose W -> [5, 3] | PredE=31.6 | VerifErr=0.248",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            6,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 32.07,
+          "energy_rollout": [
+            32.07,
+            35.75,
+            39.45
+          ],
+          "epistemic": 0.4102,
+          "curiosity": 1.449,
+          "total_cost": 84.305,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            7,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 31.7,
+          "energy_rollout": [
+            31.7,
+            35.77,
+            39.54
+          ],
+          "epistemic": 0.1867,
+          "curiosity": 0.88,
+          "total_cost": 37.792,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=35.7, curiosity=0.88)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            6,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 32.42,
+          "energy_rollout": [
+            32.42,
+            36.27,
+            39.99
+          ],
+          "epistemic": 0.4162,
+          "curiosity": 1.458,
+          "total_cost": 84.769,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            5,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 31.6,
+          "energy_rollout": [
+            31.6,
+            35.48,
+            39.15
+          ],
+          "epistemic": 0.1859,
+          "curiosity": 0.879,
+          "total_cost": 37.53,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=35.4, curiosity=0.88)."
+        }
+      ]
+    },
+    {
+      "step": 47,
+      "pos": [
+        5,
+        3
+      ],
+      "next_pos": [
+        5,
+        4
+      ],
+      "action": "S",
+      "true_dist": 19,
+      "wm_energy": 31.63,
+      "curiosity": 0.93,
+      "epistemic": 0.2224,
+      "verif_l1": 0.3539,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding S -> [5, 4] (E=31.6).",
+      "agent_thought": "At [5, 3], weighing open exits. WM projects S yields lowest future energy (31.6) and fresh value (+0.93). Moving S.",
+      "slm_trace": "State [5, 3] | Choose S -> [5, 4] | PredE=31.6 | VerifErr=0.354",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 31.15,
+          "energy_rollout": [
+            31.15,
+            36.07,
+            41.02
+          ],
+          "epistemic": 0.2077,
+          "curiosity": 1.166,
+          "total_cost": 84.915,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 31.29,
+          "energy_rollout": [
+            31.29,
+            36.29,
+            41.26
+          ],
+          "epistemic": 0.2041,
+          "curiosity": 0.791,
+          "total_cost": 41.49,
+          "signal": "STOP",
+          "whisper": "E revisits explored corridor (E=36.3); turn back."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 31.63,
+          "energy_rollout": [
+            31.63,
+            36.55,
+            41.5
+          ],
+          "epistemic": 0.2224,
+          "curiosity": 0.93,
+          "total_cost": 38.63,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=36.6, curiosity=0.93)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 30.99,
+          "energy_rollout": [
+            30.99,
+            35.99,
+            40.91
+          ],
+          "epistemic": 0.253,
+          "curiosity": 1.229,
+          "total_cost": 84.732,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 48,
+      "pos": [
+        5,
+        4
+      ],
+      "next_pos": [
+        5,
+        5
+      ],
+      "action": "S",
+      "true_dist": 18,
+      "wm_energy": 29.62,
+      "curiosity": 0.841,
+      "epistemic": 0.159,
+      "verif_l1": 0.218,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [5, 5] (E=29.6).",
+      "agent_thought": "At [5, 4], weighing open exits. WM projects S yields lowest future energy (29.6) and fresh value (+0.84). Moving S.",
+      "slm_trace": "State [5, 4] | Choose S -> [5, 5] | PredE=29.6 | VerifErr=0.218",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 29.29,
+          "energy_rollout": [
+            29.29,
+            34.25,
+            39.13
+          ],
+          "epistemic": 0.1287,
+          "curiosity": 0.685,
+          "total_cost": 39.54,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=34.2); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 29.29,
+          "energy_rollout": [
+            29.29,
+            34.41,
+            39.34
+          ],
+          "epistemic": 0.2323,
+          "curiosity": 1.2,
+          "total_cost": 83.147,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 29.62,
+          "energy_rollout": [
+            29.62,
+            34.7,
+            39.61
+          ],
+          "epistemic": 0.159,
+          "curiosity": 0.841,
+          "total_cost": 36.805,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=34.6, curiosity=0.84)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 28.99,
+          "energy_rollout": [
+            28.99,
+            34.06,
+            38.91
+          ],
+          "epistemic": 0.2796,
+          "curiosity": 1.266,
+          "total_cost": 82.722,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 49,
+      "pos": [
+        5,
+        5
+      ],
+      "next_pos": [
+        5,
+        6
+      ],
+      "action": "S",
+      "true_dist": 17,
+      "wm_energy": 27.76,
+      "curiosity": 0.85,
+      "epistemic": 0.1655,
+      "verif_l1": 0.2108,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [5, 6] (E=27.8).",
+      "agent_thought": "At [5, 5], weighing open exits. WM projects S yields lowest future energy (27.8) and fresh value (+0.85). Moving S.",
+      "slm_trace": "State [5, 5] | Choose S -> [5, 6] | PredE=27.8 | VerifErr=0.211",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 27.56,
+          "energy_rollout": [
+            27.56,
+            33.02,
+            38.33
+          ],
+          "epistemic": 0.1378,
+          "curiosity": 0.698,
+          "total_cost": 38.272,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=33.0); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 27.58,
+          "energy_rollout": [
+            27.58,
+            33.16,
+            38.54
+          ],
+          "epistemic": 0.1965,
+          "curiosity": 1.15,
+          "total_cost": 81.945,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 27.76,
+          "energy_rollout": [
+            27.76,
+            33.33,
+            38.69
+          ],
+          "epistemic": 0.1655,
+          "curiosity": 0.85,
+          "total_cost": 35.409,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=33.3, curiosity=0.85)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 27.36,
+          "energy_rollout": [
+            27.36,
+            32.89,
+            38.17
+          ],
+          "epistemic": 0.1967,
+          "curiosity": 1.15,
+          "total_cost": 81.655,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 50,
+      "pos": [
+        5,
+        6
+      ],
+      "next_pos": [
+        5,
+        7
+      ],
+      "action": "S",
+      "true_dist": 16,
+      "wm_energy": 30.29,
+      "curiosity": 0.828,
+      "epistemic": 0.1494,
+      "verif_l1": 0.2862,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [5, 7] (E=30.3).",
+      "agent_thought": "At [5, 6], weighing open exits. WM projects S yields lowest future energy (30.3) and fresh value (+0.83). Moving S.",
+      "slm_trace": "State [5, 6] | Choose S -> [5, 7] | PredE=30.3 | VerifErr=0.286",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 29.96,
+          "energy_rollout": [
+            29.96,
+            34.66,
+            39.24
+          ],
+          "epistemic": 0.1319,
+          "curiosity": 0.69,
+          "total_cost": 39.931,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=34.6); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 29.86,
+          "energy_rollout": [
+            29.86,
+            34.79,
+            39.43
+          ],
+          "epistemic": 0.2137,
+          "curiosity": 1.174,
+          "total_cost": 83.518,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 30.29,
+          "energy_rollout": [
+            30.29,
+            35.14,
+            39.75
+          ],
+          "epistemic": 0.1494,
+          "curiosity": 0.828,
+          "total_cost": 37.232,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=35.1, curiosity=0.83)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 29.61,
+          "energy_rollout": [
+            29.61,
+            34.44,
+            38.98
+          ],
+          "epistemic": 0.2619,
+          "curiosity": 1.242,
+          "total_cost": 83.1,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 51,
+      "pos": [
+        5,
+        7
+      ],
+      "next_pos": [
+        4,
+        7
+      ],
+      "action": "W",
+      "true_dist": 15,
+      "wm_energy": 30.78,
+      "curiosity": 0.84,
+      "epistemic": 0.158,
+      "verif_l1": 0.2151,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,W (higher imagined energy / dead-end). Guiding W -> [4, 7] (E=30.8).",
+      "agent_thought": "At [5, 7], weighing open exits. WM projects W yields lowest future energy (30.8) and fresh value (+0.84). Moving W.",
+      "slm_trace": "State [5, 7] | Choose W -> [4, 7] | PredE=30.8 | VerifErr=0.215",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            5,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 31.22,
+          "energy_rollout": [
+            31.22,
+            36.06,
+            40.28
+          ],
+          "epistemic": 0.2358,
+          "curiosity": 0.835,
+          "total_cost": 41.02,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=35.9); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            6,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 30.76,
+          "energy_rollout": [
+            30.76,
+            35.92,
+            40.31
+          ],
+          "epistemic": 0.1642,
+          "curiosity": 1.105,
+          "total_cost": 84.56,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            5,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 31.16,
+          "energy_rollout": [
+            31.16,
+            36.27,
+            40.6
+          ],
+          "epistemic": 0.2087,
+          "curiosity": 1.167,
+          "total_cost": 84.846,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            4,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 30.78,
+          "energy_rollout": [
+            30.78,
+            35.75,
+            39.98
+          ],
+          "epistemic": 0.158,
+          "curiosity": 0.84,
+          "total_cost": 37.663,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=35.5, curiosity=0.84)."
+        }
+      ]
+    },
+    {
+      "step": 52,
+      "pos": [
+        4,
+        7
+      ],
+      "next_pos": [
+        3,
+        7
+      ],
+      "action": "W",
+      "true_dist": 14,
+      "wm_energy": 27.6,
+      "curiosity": 0.888,
+      "epistemic": 0.1923,
+      "verif_l1": 0.2369,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [3, 7] (E=27.6).",
+      "agent_thought": "At [4, 7], weighing open exits. WM projects W yields lowest future energy (27.6) and fresh value (+0.89). Moving W.",
+      "slm_trace": "State [4, 7] | Choose W -> [3, 7] | PredE=27.6 | VerifErr=0.237",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            4,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 27.88,
+          "energy_rollout": [
+            27.88,
+            33.74,
+            39.11
+          ],
+          "epistemic": 0.4083,
+          "curiosity": 1.447,
+          "total_cost": 82.127,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            5,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 27.45,
+          "energy_rollout": [
+            27.45,
+            33.43,
+            38.98
+          ],
+          "epistemic": 0.2378,
+          "curiosity": 0.838,
+          "total_cost": 38.448,
+          "signal": "STOP",
+          "whisper": "E revisits explored corridor (E=33.3); turn back."
+        },
+        {
+          "dir": "S",
+          "target": [
+            4,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 27.74,
+          "energy_rollout": [
+            27.74,
+            33.74,
+            39.23
+          ],
+          "epistemic": 0.3781,
+          "curiosity": 1.404,
+          "total_cost": 82.17,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            3,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 27.6,
+          "energy_rollout": [
+            27.6,
+            33.49,
+            38.85
+          ],
+          "epistemic": 0.1923,
+          "curiosity": 0.888,
+          "total_cost": 35.426,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=33.3, curiosity=0.89)."
+        }
+      ]
+    },
+    {
+      "step": 53,
+      "pos": [
+        3,
+        7
+      ],
+      "next_pos": [
+        3,
+        8
+      ],
+      "action": "S",
+      "true_dist": 13,
+      "wm_energy": 30.82,
+      "curiosity": 0.923,
+      "epistemic": 0.2173,
+      "verif_l1": 0.3158,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding S -> [3, 8] (E=30.8).",
+      "agent_thought": "At [3, 7], weighing open exits. WM projects S yields lowest future energy (30.8) and fresh value (+0.92). Moving S.",
+      "slm_trace": "State [3, 7] | Choose S -> [3, 8] | PredE=30.8 | VerifErr=0.316",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 30.56,
+          "energy_rollout": [
+            30.56,
+            35.98,
+            41.29
+          ],
+          "epistemic": 0.2144,
+          "curiosity": 1.175,
+          "total_cost": 84.769,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 30.66,
+          "energy_rollout": [
+            30.66,
+            36.16,
+            41.51
+          ],
+          "epistemic": 0.2104,
+          "curiosity": 0.8,
+          "total_cost": 41.311,
+          "signal": "STOP",
+          "whisper": "E revisits explored corridor (E=36.1); turn back."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 30.82,
+          "energy_rollout": [
+            30.82,
+            36.31,
+            41.65
+          ],
+          "epistemic": 0.2173,
+          "curiosity": 0.923,
+          "total_cost": 38.336,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=36.3, curiosity=0.92)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 30.44,
+          "energy_rollout": [
+            30.44,
+            35.93,
+            41.2
+          ],
+          "epistemic": 0.2402,
+          "curiosity": 1.211,
+          "total_cost": 84.645,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 54,
+      "pos": [
+        3,
+        8
+      ],
+      "next_pos": [
+        3,
+        9
+      ],
+      "action": "S",
+      "true_dist": 12,
+      "wm_energy": 26.05,
+      "curiosity": 0.853,
+      "epistemic": 0.1671,
+      "verif_l1": 0.3571,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding S -> [3, 9] (E=26.1).",
+      "agent_thought": "At [3, 8], weighing open exits. WM projects S yields lowest future energy (26.1) and fresh value (+0.85). Moving S.",
+      "slm_trace": "State [3, 8] | Choose S -> [3, 9] | PredE=26.1 | VerifErr=0.357",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 25.77,
+          "energy_rollout": [
+            25.77,
+            31.11,
+            36.32
+          ],
+          "epistemic": 0.1454,
+          "curiosity": 0.709,
+          "total_cost": 36.358,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=31.1); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 25.87,
+          "energy_rollout": [
+            25.87,
+            31.33,
+            36.59
+          ],
+          "epistemic": 0.2128,
+          "curiosity": 1.173,
+          "total_cost": 80.088,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 26.05,
+          "energy_rollout": [
+            26.05,
+            31.48,
+            36.72
+          ],
+          "epistemic": 0.1671,
+          "curiosity": 0.853,
+          "total_cost": 33.567,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.4, curiosity=0.85)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 25.58,
+          "energy_rollout": [
+            25.58,
+            31.0,
+            36.18
+          ],
+          "epistemic": 0.1861,
+          "curiosity": 1.136,
+          "total_cost": 79.781,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 55,
+      "pos": [
+        3,
+        9
+      ],
+      "next_pos": [
+        2,
+        9
+      ],
+      "action": "W",
+      "true_dist": 11,
+      "wm_energy": 25.84,
+      "curiosity": 1.206,
+      "epistemic": 0.2368,
+      "verif_l1": 0.5973,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,E,W (higher imagined energy / dead-end). Guiding W -> [2, 9] (E=25.8).",
+      "agent_thought": "At [3, 9], weighing open exits. WM projects W yields lowest future energy (25.8) and fresh value (+1.21). Moving W.",
+      "slm_trace": "State [3, 9] | Choose W -> [2, 9] | PredE=25.8 | VerifErr=0.597",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 25.78,
+          "energy_rollout": [
+            25.78,
+            31.41,
+            36.86
+          ],
+          "epistemic": 0.2757,
+          "curiosity": 0.891,
+          "total_cost": 36.461,
+          "signal": "STOP",
+          "whisper": "N revisits explored corridor (E=31.4); turn back."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 26.02,
+          "energy_rollout": [
+            26.02,
+            31.63,
+            37.07
+          ],
+          "epistemic": 0.2304,
+          "curiosity": 0.941,
+          "total_cost": 33.632,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=31.6, curiosity=0.94)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 25.89,
+          "energy_rollout": [
+            25.89,
+            31.55,
+            36.99
+          ],
+          "epistemic": 0.3174,
+          "curiosity": 1.319,
+          "total_cost": 80.158,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 25.84,
+          "energy_rollout": [
+            25.84,
+            31.53,
+            36.96
+          ],
+          "epistemic": 0.2368,
+          "curiosity": 1.206,
+          "total_cost": 30.237,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=31.4, curiosity=1.21)."
+        }
+      ]
+    },
+    {
+      "step": 56,
+      "pos": [
+        2,
+        9
+      ],
+      "next_pos": [
+        1,
+        9
+      ],
+      "action": "W",
+      "true_dist": 10,
+      "wm_energy": 22.79,
+      "curiosity": 1.22,
+      "epistemic": 0.2465,
+      "verif_l1": 0.2422,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding W -> [1, 9] (E=22.8).",
+      "agent_thought": "At [2, 9], weighing open exits. WM projects W yields lowest future energy (22.8) and fresh value (+1.22). Moving W.",
+      "slm_trace": "State [2, 9] | Choose W -> [1, 9] | PredE=22.8 | VerifErr=0.242",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            2,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 23.01,
+          "energy_rollout": [
+            23.01,
+            28.49,
+            33.83
+          ],
+          "epistemic": 0.3026,
+          "curiosity": 1.299,
+          "total_cost": 77.144,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            3,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 23.04,
+          "energy_rollout": [
+            23.04,
+            28.63,
+            34.03
+          ],
+          "epistemic": 0.1959,
+          "curiosity": 0.779,
+          "total_cost": 33.79,
+          "signal": "STOP",
+          "whisper": "E revisits explored corridor (E=28.6); turn back."
+        },
+        {
+          "dir": "S",
+          "target": [
+            2,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 23.21,
+          "energy_rollout": [
+            23.21,
+            28.77,
+            34.14
+          ],
+          "epistemic": 0.3174,
+          "curiosity": 1.319,
+          "total_cost": 77.39,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            1,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 22.79,
+          "energy_rollout": [
+            22.79,
+            28.34,
+            33.65
+          ],
+          "epistemic": 0.2465,
+          "curiosity": 1.22,
+          "total_cost": 27.043,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=28.3, curiosity=1.22)."
+        }
+      ]
+    },
+    {
+      "step": 57,
+      "pos": [
+        1,
+        9
+      ],
+      "next_pos": [
+        1,
+        8
+      ],
+      "action": "N",
+      "true_dist": 9,
+      "wm_energy": 25.58,
+      "curiosity": 1.167,
+      "epistemic": 0.2082,
+      "verif_l1": 0.4134,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,E (higher imagined energy / dead-end). Guiding N -> [1, 8] (E=25.6).",
+      "agent_thought": "At [1, 9], weighing open exits. WM projects N yields lowest future energy (25.6) and fresh value (+1.17). Moving N.",
+      "slm_trace": "State [1, 9] | Choose N -> [1, 8] | PredE=25.6 | VerifErr=0.413",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 25.58,
+          "energy_rollout": [
+            25.58,
+            30.8,
+            35.63
+          ],
+          "epistemic": 0.2082,
+          "curiosity": 1.167,
+          "total_cost": 29.504,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=30.7, curiosity=1.17)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 25.37,
+          "energy_rollout": [
+            25.37,
+            30.82,
+            35.81
+          ],
+          "epistemic": 0.1807,
+          "curiosity": 0.872,
+          "total_cost": 32.792,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=30.7, curiosity=0.87)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            10
+          ],
+          "is_wall": true,
+          "energy_1": 25.67,
+          "energy_rollout": [
+            25.67,
+            31.09,
+            36.02
+          ],
+          "epistemic": 0.2124,
+          "curiosity": 1.172,
+          "total_cost": 79.753,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            9
+          ],
+          "is_wall": true,
+          "energy_1": 25.24,
+          "energy_rollout": [
+            25.24,
+            30.54,
+            35.36
+          ],
+          "epistemic": 0.1555,
+          "curiosity": 1.093,
+          "total_cost": 79.29,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 58,
+      "pos": [
+        1,
+        8
+      ],
+      "next_pos": [
+        1,
+        7
+      ],
+      "action": "N",
+      "true_dist": 8,
+      "wm_energy": 19.27,
+      "curiosity": 1.071,
+      "epistemic": 0.1398,
+      "verif_l1": 0.2019,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [1, 7] (E=19.3).",
+      "agent_thought": "At [1, 8], weighing open exits. WM projects N yields lowest future energy (19.3) and fresh value (+1.07). Moving N.",
+      "slm_trace": "State [1, 8] | Choose N -> [1, 7] | PredE=19.3 | VerifErr=0.202",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 19.27,
+          "energy_rollout": [
+            19.27,
+            26.22,
+            32.6
+          ],
+          "epistemic": 0.1398,
+          "curiosity": 1.071,
+          "total_cost": 24.96,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=26.0, curiosity=1.07)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 18.23,
+          "energy_rollout": [
+            18.23,
+            25.13,
+            31.86
+          ],
+          "epistemic": 0.2106,
+          "curiosity": 1.17,
+          "total_cost": 73.905,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            9
+          ],
+          "is_wall": false,
+          "energy_1": 18.73,
+          "energy_rollout": [
+            18.73,
+            25.74,
+            32.32
+          ],
+          "epistemic": 0.1765,
+          "curiosity": 0.866,
+          "total_cost": 27.73,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=25.6, curiosity=0.87)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            8
+          ],
+          "is_wall": true,
+          "energy_1": 19.15,
+          "energy_rollout": [
+            19.15,
+            26.05,
+            32.4
+          ],
+          "epistemic": 0.153,
+          "curiosity": 1.089,
+          "total_cost": 74.778,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 59,
+      "pos": [
+        1,
+        7
+      ],
+      "next_pos": [
+        1,
+        6
+      ],
+      "action": "N",
+      "true_dist": 7,
+      "wm_energy": 26.61,
+      "curiosity": 1.066,
+      "epistemic": 0.1368,
+      "verif_l1": 0.2409,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [1, 6] (E=26.6).",
+      "agent_thought": "At [1, 7], weighing open exits. WM projects N yields lowest future energy (26.6) and fresh value (+1.07). Moving N.",
+      "slm_trace": "State [1, 7] | Choose N -> [1, 6] | PredE=26.6 | VerifErr=0.241",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 26.61,
+          "energy_rollout": [
+            26.61,
+            33.13,
+            37.82
+          ],
+          "epistemic": 0.1368,
+          "curiosity": 1.066,
+          "total_cost": 31.454,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=32.5, curiosity=1.07)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 25.45,
+          "energy_rollout": [
+            25.45,
+            32.38,
+            37.6
+          ],
+          "epistemic": 0.1994,
+          "curiosity": 1.154,
+          "total_cost": 80.654,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            8
+          ],
+          "is_wall": false,
+          "energy_1": 25.86,
+          "energy_rollout": [
+            25.86,
+            32.77,
+            37.8
+          ],
+          "epistemic": 0.1397,
+          "curiosity": 0.814,
+          "total_cost": 34.331,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=32.1, curiosity=0.81)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            7
+          ],
+          "is_wall": true,
+          "energy_1": 26.27,
+          "energy_rollout": [
+            26.27,
+            32.83,
+            37.54
+          ],
+          "epistemic": 0.2171,
+          "curiosity": 1.179,
+          "total_cost": 81.035,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 60,
+      "pos": [
+        1,
+        6
+      ],
+      "next_pos": [
+        1,
+        5
+      ],
+      "action": "N",
+      "true_dist": 6,
+      "wm_energy": 29.53,
+      "curiosity": 1.009,
+      "epistemic": 0.0955,
+      "verif_l1": 0.2485,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [1, 5] (E=29.5).",
+      "agent_thought": "At [1, 6], weighing open exits. WM projects N yields lowest future energy (29.5) and fresh value (+1.01). Moving N.",
+      "slm_trace": "State [1, 6] | Choose N -> [1, 5] | PredE=29.5 | VerifErr=0.249",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 29.53,
+          "energy_rollout": [
+            29.53,
+            34.91,
+            38.32
+          ],
+          "epistemic": 0.0955,
+          "curiosity": 1.009,
+          "total_cost": 33.245,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=34.3, curiosity=1.01)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 28.39,
+          "energy_rollout": [
+            28.39,
+            34.43,
+            38.34
+          ],
+          "epistemic": 0.2244,
+          "curiosity": 1.189,
+          "total_cost": 82.529,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            7
+          ],
+          "is_wall": false,
+          "energy_1": 28.71,
+          "energy_rollout": [
+            28.71,
+            34.68,
+            38.44
+          ],
+          "epistemic": 0.1106,
+          "curiosity": 0.773,
+          "total_cost": 36.168,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=33.9, curiosity=0.77)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            6
+          ],
+          "is_wall": true,
+          "energy_1": 29.11,
+          "energy_rollout": [
+            29.11,
+            34.6,
+            38.06
+          ],
+          "epistemic": 0.2225,
+          "curiosity": 1.186,
+          "total_cost": 82.74,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 61,
+      "pos": [
+        1,
+        5
+      ],
+      "next_pos": [
+        1,
+        4
+      ],
+      "action": "N",
+      "true_dist": 5,
+      "wm_energy": 25.96,
+      "curiosity": 1.063,
+      "epistemic": 0.1342,
+      "verif_l1": 0.2092,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [1, 4] (E=26.0).",
+      "agent_thought": "At [1, 5], weighing open exits. WM projects N yields lowest future energy (26.0) and fresh value (+1.06). Moving N.",
+      "slm_trace": "State [1, 5] | Choose N -> [1, 4] | PredE=26.0 | VerifErr=0.209",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 25.96,
+          "energy_rollout": [
+            25.96,
+            33.16,
+            37.98
+          ],
+          "epistemic": 0.1342,
+          "curiosity": 1.063,
+          "total_cost": 31.306,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=32.4, curiosity=1.06)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 24.48,
+          "energy_rollout": [
+            24.48,
+            32.1,
+            37.63
+          ],
+          "epistemic": 0.1797,
+          "curiosity": 1.127,
+          "total_cost": 80.277,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            6
+          ],
+          "is_wall": false,
+          "energy_1": 25.04,
+          "energy_rollout": [
+            25.04,
+            32.62,
+            37.87
+          ],
+          "epistemic": 0.1414,
+          "curiosity": 0.817,
+          "total_cost": 34.028,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=31.8, curiosity=0.82)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            5
+          ],
+          "is_wall": true,
+          "energy_1": 25.75,
+          "energy_rollout": [
+            25.75,
+            32.94,
+            37.78
+          ],
+          "epistemic": 0.1991,
+          "curiosity": 1.154,
+          "total_cost": 81.002,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 62,
+      "pos": [
+        1,
+        4
+      ],
+      "next_pos": [
+        1,
+        3
+      ],
+      "action": "N",
+      "true_dist": 4,
+      "wm_energy": 28.32,
+      "curiosity": 1.021,
+      "epistemic": 0.1046,
+      "verif_l1": 0.3103,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted N,S (higher imagined energy / dead-end). Guiding N -> [1, 3] (E=28.3).",
+      "agent_thought": "At [1, 4], weighing open exits. WM projects N yields lowest future energy (28.3) and fresh value (+1.02). Moving N.",
+      "slm_trace": "State [1, 4] | Choose N -> [1, 3] | PredE=28.3 | VerifErr=0.310",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 28.32,
+          "energy_rollout": [
+            28.32,
+            34.06,
+            37.64
+          ],
+          "epistemic": 0.1046,
+          "curiosity": 1.021,
+          "total_cost": 32.317,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=33.3, curiosity=1.02)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 27.11,
+          "energy_rollout": [
+            27.11,
+            33.53,
+            37.66
+          ],
+          "epistemic": 0.221,
+          "curiosity": 1.184,
+          "total_cost": 81.582,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 27.47,
+          "energy_rollout": [
+            27.47,
+            33.81,
+            37.76
+          ],
+          "epistemic": 0.104,
+          "curiosity": 0.764,
+          "total_cost": 35.249,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=33.0, curiosity=0.76)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 27.95,
+          "energy_rollout": [
+            27.95,
+            33.77,
+            37.38
+          ],
+          "epistemic": 0.1589,
+          "curiosity": 1.098,
+          "total_cost": 81.939,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 63,
+      "pos": [
+        1,
+        3
+      ],
+      "next_pos": [
+        2,
+        3
+      ],
+      "action": "E",
+      "true_dist": 3,
+      "wm_energy": 18.35,
+      "curiosity": 1.17,
+      "epistemic": 0.211,
+      "verif_l1": 0.3123,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,S (higher imagined energy / dead-end). Guiding E -> [2, 3] (E=18.4).",
+      "agent_thought": "At [1, 3], weighing open exits. WM projects E yields lowest future energy (18.4) and fresh value (+1.17). Moving E.",
+      "slm_trace": "State [1, 3] | Choose E -> [2, 3] | PredE=18.4 | VerifErr=0.312",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            1,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 19.75,
+          "energy_rollout": [
+            19.75,
+            27.41,
+            34.3
+          ],
+          "epistemic": 0.1819,
+          "curiosity": 1.13,
+          "total_cost": 76.023,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            2,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 18.35,
+          "energy_rollout": [
+            18.35,
+            25.88,
+            33.23
+          ],
+          "epistemic": 0.211,
+          "curiosity": 1.17,
+          "total_cost": 24.651,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=25.8, curiosity=1.17)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            1,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 19.01,
+          "energy_rollout": [
+            19.01,
+            26.7,
+            33.85
+          ],
+          "epistemic": 0.1878,
+          "curiosity": 0.882,
+          "total_cost": 28.639,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=26.5, curiosity=0.88)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            0,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 19.7,
+          "energy_rollout": [
+            19.7,
+            27.32,
+            34.17
+          ],
+          "epistemic": 0.1882,
+          "curiosity": 1.138,
+          "total_cost": 75.926,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    },
+    {
+      "step": 64,
+      "pos": [
+        2,
+        3
+      ],
+      "next_pos": [
+        3,
+        3
+      ],
+      "action": "E",
+      "true_dist": 2,
+      "wm_energy": 12.39,
+      "curiosity": 1.339,
+      "epistemic": 0.3317,
+      "verif_l1": 0.2126,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted E,W (higher imagined energy / dead-end). Guiding E -> [3, 3] (E=12.4).",
+      "agent_thought": "At [2, 3], weighing open exits. WM projects E yields lowest future energy (12.4) and fresh value (+1.34). Moving E.",
+      "slm_trace": "State [2, 3] | Choose E -> [3, 3] | PredE=12.4 | VerifErr=0.213",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            2,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 13.87,
+          "energy_rollout": [
+            13.87,
+            21.85,
+            29.89
+          ],
+          "epistemic": 0.3269,
+          "curiosity": 1.333,
+          "total_cost": 70.538,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            3,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 12.39,
+          "energy_rollout": [
+            12.39,
+            19.97,
+            28.23
+          ],
+          "epistemic": 0.3317,
+          "curiosity": 1.339,
+          "total_cost": 18.859,
+          "signal": "CAUTION",
+          "whisper": "E drifts away from goal (imagined E=20.2, curiosity=1.34)."
+        },
+        {
+          "dir": "S",
+          "target": [
+            2,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 13.4,
+          "energy_rollout": [
+            13.4,
+            21.34,
+            29.48
+          ],
+          "epistemic": 0.3379,
+          "curiosity": 1.348,
+          "total_cost": 70.057,
+          "signal": "VETO",
+          "whisper": "Wall to the S \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "W",
+          "target": [
+            1,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 14.17,
+          "energy_rollout": [
+            14.17,
+            22.18,
+            30.13
+          ],
+          "epistemic": 0.3016,
+          "curiosity": 1.041,
+          "total_cost": 24.121,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=22.2, curiosity=1.04)."
+        }
+      ]
+    },
+    {
+      "step": 65,
+      "pos": [
+        3,
+        3
+      ],
+      "next_pos": [
+        3,
+        4
+      ],
+      "action": "S",
+      "true_dist": 1,
+      "wm_energy": 23.9,
+      "curiosity": 1.107,
+      "epistemic": 0.1658,
+      "verif_l1": 0.2497,
+      "signal": "STOP_VETO",
+      "wm_voice": "Subconscious halted S,W (higher imagined energy / dead-end). Guiding S -> [3, 4] (E=23.9).",
+      "agent_thought": "At [3, 3], weighing open exits. WM projects S yields lowest future energy (23.9) and fresh value (+1.11). Moving S.",
+      "slm_trace": "State [3, 3] | Choose S -> [3, 4] | PredE=23.9 | VerifErr=0.250",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            2
+          ],
+          "is_wall": true,
+          "energy_1": 24.72,
+          "energy_rollout": [
+            24.72,
+            31.58,
+            36.53
+          ],
+          "epistemic": 0.1653,
+          "curiosity": 1.106,
+          "total_cost": 79.835,
+          "signal": "VETO",
+          "whisper": "Wall to the N \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            3
+          ],
+          "is_wall": true,
+          "energy_1": 23.4,
+          "energy_rollout": [
+            23.4,
+            30.63,
+            36.21
+          ],
+          "epistemic": 0.1609,
+          "curiosity": 1.1,
+          "total_cost": 78.976,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            4
+          ],
+          "is_wall": false,
+          "energy_1": 23.9,
+          "energy_rollout": [
+            23.9,
+            31.11,
+            36.45
+          ],
+          "epistemic": 0.1658,
+          "curiosity": 1.107,
+          "total_cost": 29.379,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=30.5, curiosity=1.11)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 24.42,
+          "energy_rollout": [
+            24.42,
+            31.28,
+            36.27
+          ],
+          "epistemic": 0.1118,
+          "curiosity": 0.775,
+          "total_cost": 32.881,
+          "signal": "CAUTION",
+          "whisper": "W drifts away from goal (imagined E=30.7, curiosity=0.78)."
+        }
+      ]
+    },
+    {
+      "step": 66,
+      "pos": [
+        3,
+        4
+      ],
+      "next_pos": [
+        3,
+        5
+      ],
+      "action": "S",
+      "true_dist": 0,
+      "wm_energy": 35.58,
+      "curiosity": 0.96,
+      "epistemic": 0.0607,
+      "verif_l1": 0.3685,
+      "signal": "DISCOVERY",
+      "wm_voice": "Goal reached at [3, 5]! Energy collapsed to 0.0.",
+      "agent_thought": "At [3, 4], weighing open exits. WM projects S yields lowest future energy (35.6) and fresh value (+0.96). Moving S.",
+      "slm_trace": "State [3, 4] | Choose S -> [3, 5] | PredE=35.6 | VerifErr=0.369",
+      "candidates": [
+        {
+          "dir": "N",
+          "target": [
+            3,
+            3
+          ],
+          "is_wall": false,
+          "energy_1": 36.45,
+          "energy_rollout": [
+            36.45,
+            37.97,
+            39.22
+          ],
+          "epistemic": 0.0744,
+          "curiosity": 0.723,
+          "total_cost": 40.161,
+          "signal": "CAUTION",
+          "whisper": "N drifts away from goal (imagined E=37.9, curiosity=0.72)."
+        },
+        {
+          "dir": "E",
+          "target": [
+            4,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 35.46,
+          "energy_rollout": [
+            35.46,
+            37.91,
+            39.36
+          ],
+          "epistemic": 0.2818,
+          "curiosity": 1.27,
+          "total_cost": 86.306,
+          "signal": "VETO",
+          "whisper": "Wall to the E \u2014 blocked, zero progress."
+        },
+        {
+          "dir": "S",
+          "target": [
+            3,
+            5
+          ],
+          "is_wall": false,
+          "energy_1": 35.58,
+          "energy_rollout": [
+            35.58,
+            38.08,
+            39.5
+          ],
+          "epistemic": 0.0607,
+          "curiosity": 0.96,
+          "total_cost": 36.758,
+          "signal": "CAUTION",
+          "whisper": "S drifts away from goal (imagined E=37.7, curiosity=0.96)."
+        },
+        {
+          "dir": "W",
+          "target": [
+            2,
+            4
+          ],
+          "is_wall": true,
+          "energy_1": 35.69,
+          "energy_rollout": [
+            35.69,
+            37.69,
+            38.96
+          ],
+          "epistemic": 0.2389,
+          "curiosity": 1.209,
+          "total_cost": 86.237,
+          "signal": "VETO",
+          "whisper": "Wall to the W \u2014 blocked, zero progress."
+        }
+      ]
+    }
+  ]
+}

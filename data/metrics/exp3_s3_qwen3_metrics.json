@@ -1,0 +1,141 @@
+{
+  "experiment": "s3_qwen3_0.6b_lora_grpo",
+  "paper": "arXiv:2611.08615",
+  "model": "Qwen/Qwen3-0.6B",
+  "device": "Tesla T4",
+  "total_time_s": 244.1,
+  "base_qwen3": {
+    "N4": {
+      "n_agents": 4,
+      "n_problems": 10,
+      "success_rate": 0.6,
+      "mean_reward": 0.58,
+      "mean_msgs_per_team": 5.6,
+      "one_broadcast_each_rate": 0.6
+    },
+    "N6_zeroshot": {
+      "n_agents": 6,
+      "n_problems": 8,
+      "success_rate": 0.875,
+      "mean_reward": 0.84,
+      "mean_msgs_per_team": 6.75,
+      "one_broadcast_each_rate": 0.875
+    }
+  },
+  "s3_trained_qwen3": {
+    "N4": {
+      "n_agents": 4,
+      "n_problems": 10,
+      "success_rate": 0.8,
+      "mean_reward": 0.78,
+      "mean_msgs_per_team": 4.0,
+      "one_broadcast_each_rate": 1.0
+    },
+    "N6_zeroshot": {
+      "n_agents": 6,
+      "n_problems": 8,
+      "success_rate": 1.0,
+      "mean_reward": 0.972,
+      "mean_msgs_per_team": 6.0,
+      "one_broadcast_each_rate": 1.0
+    }
+  },
+  "training_log": [
+    {
+      "update": 1,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 80.3
+    },
+    {
+      "update": 2,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 90.5
+    },
+    {
+      "update": 3,
+      "success": 1.0,
+      "mean_reward": 0.974,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 99.8
+    },
+    {
+      "update": 4,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 109.5
+    },
+    {
+      "update": 5,
+      "success": 1.0,
+      "mean_reward": 0.974,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 119.6
+    },
+    {
+      "update": 6,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 129.7
+    },
+    {
+      "update": 7,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 139.1
+    },
+    {
+      "update": 8,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 148.8
+    },
+    {
+      "update": 9,
+      "success": 1.0,
+      "mean_reward": 0.974,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 158.3
+    },
+    {
+      "update": 10,
+      "success": 1.0,
+      "mean_reward": 0.974,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 168.5
+    },
+    {
+      "update": 11,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 177.9
+    },
+    {
+      "update": 12,
+      "success": 1.0,
+      "mean_reward": 0.975,
+      "msgs_per_team": 4.0,
+      "one_bcast_each": 1.0,
+      "elapsed_s": 188.5
+    }
+  ]
+}

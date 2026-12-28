@@ -1,0 +1,39 @@
+{
+  "id": "204952_e3fda9",
+  "title": "s\u00b3 Information Aggregation (Qwen3-0.6B \u00b7 T4)",
+  "task": "Reproduce s\u00b3 Information Aggregation (arXiv:2611.08615) with 4 real Qwen3-0.6B agents on Tesla T4.",
+  "mode": "s3_agg",
+  "agents": [
+    "agent_1",
+    "agent_2",
+    "agent_3",
+    "agent_4"
+  ],
+  "model": "Qwen/Qwen3-0.6B (T4)",
+  "thinking": false,
+  "wm": true,
+  "comm": true,
+  "seed": 42,
+  "saved": true,
+  "status": "done",
+  "created_ts": 1798471192.90766,
+  "created_at": "2026-12-28 20:49",
+  "event_count": 65,
+  "updated_at": "2026-12-28 20:51:01",
+  "ground_truth": {
+    "assignments": {
+      "agent_1": 82,
+      "agent_2": 15,
+      "agent_3": 4,
+      "agent_4": 95
+    },
+    "gold_sorted": [
+      4,
+      15,
+      82,
+      95
+    ]
+  },
+  "solved": false,
+  "winner": null
+}

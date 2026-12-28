@@ -1,0 +1,359 @@
+{
+  "experiment": "s3_swarm_and_gokul_hybrid_v2",
+  "device": "Tesla T4",
+  "total_time_s": 316.0,
+  "training_logs": {
+    "solo": [
+      {
+        "update": 1,
+        "success": 0.25,
+        "reward": 0.24,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 0.8
+      },
+      {
+        "update": 12,
+        "success": 0.5,
+        "reward": 0.441,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 3.7
+      },
+      {
+        "update": 24,
+        "success": 0.25,
+        "reward": 0.201,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 6.3
+      },
+      {
+        "update": 36,
+        "success": 1.0,
+        "reward": 0.842,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 9.0
+      },
+      {
+        "update": 48,
+        "success": 0.75,
+        "reward": 0.609,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 11.9
+      },
+      {
+        "update": 60,
+        "success": 0.25,
+        "reward": 0.234,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "elapsed_s": 14.6
+      }
+    ],
+    "s3_individual": [
+      {
+        "update": 1,
+        "success": 0.25,
+        "reward": 0.217,
+        "overlap": 0.354,
+        "msgs_per_team": 21.12,
+        "elapsed_s": 0.5
+      },
+      {
+        "update": 12,
+        "success": 0.188,
+        "reward": 0.163,
+        "overlap": 0.288,
+        "msgs_per_team": 20.69,
+        "elapsed_s": 9.6
+      },
+      {
+        "update": 24,
+        "success": 0.281,
+        "reward": 0.237,
+        "overlap": 0.213,
+        "msgs_per_team": 21.81,
+        "elapsed_s": 18.9
+      },
+      {
+        "update": 36,
+        "success": 0.469,
+        "reward": 0.408,
+        "overlap": 0.269,
+        "msgs_per_team": 20.25,
+        "elapsed_s": 28.7
+      },
+      {
+        "update": 48,
+        "success": 0.375,
+        "reward": 0.324,
+        "overlap": 0.287,
+        "msgs_per_team": 21.66,
+        "elapsed_s": 38.2
+      },
+      {
+        "update": 60,
+        "success": 0.188,
+        "reward": 0.162,
+        "overlap": 0.195,
+        "msgs_per_team": 22.62,
+        "elapsed_s": 47.6
+      }
+    ],
+    "s3_cooperative": [
+      {
+        "update": 1,
+        "success": 0.25,
+        "reward": 0.223,
+        "overlap": 0.377,
+        "msgs_per_team": 20.53,
+        "elapsed_s": 0.8
+      },
+      {
+        "update": 12,
+        "success": 0.281,
+        "reward": 0.246,
+        "overlap": 0.246,
+        "msgs_per_team": 18.38,
+        "elapsed_s": 10.1
+      },
+      {
+        "update": 24,
+        "success": 0.0,
+        "reward": 0.0,
+        "overlap": 0.414,
+        "msgs_per_team": 20.69,
+        "elapsed_s": 20.2
+      },
+      {
+        "update": 36,
+        "success": 0.25,
+        "reward": 0.234,
+        "overlap": 0.516,
+        "msgs_per_team": 17.62,
+        "elapsed_s": 30.1
+      },
+      {
+        "update": 48,
+        "success": 0.438,
+        "reward": 0.365,
+        "overlap": 0.355,
+        "msgs_per_team": 17.84,
+        "elapsed_s": 40.4
+      },
+      {
+        "update": 60,
+        "success": 0.406,
+        "reward": 0.363,
+        "overlap": 0.209,
+        "msgs_per_team": 12.69,
+        "elapsed_s": 49.9
+      }
+    ],
+    "gokul_hybrid": [
+      {
+        "update": 1,
+        "success": 0.5,
+        "reward": 0.445,
+        "overlap": 0.463,
+        "msgs_per_team": 17.12,
+        "elapsed_s": 1.3
+      },
+      {
+        "update": 12,
+        "success": 0.469,
+        "reward": 0.408,
+        "overlap": 0.206,
+        "msgs_per_team": 19.78,
+        "elapsed_s": 16.4
+      },
+      {
+        "update": 24,
+        "success": 0.219,
+        "reward": 0.188,
+        "overlap": 0.211,
+        "msgs_per_team": 22.44,
+        "elapsed_s": 32.4
+      },
+      {
+        "update": 36,
+        "success": 0.188,
+        "reward": 0.159,
+        "overlap": 0.202,
+        "msgs_per_team": 20.06,
+        "elapsed_s": 48.2
+      },
+      {
+        "update": 48,
+        "success": 0.406,
+        "reward": 0.339,
+        "overlap": 0.255,
+        "msgs_per_team": 9.62,
+        "elapsed_s": 64.4
+      },
+      {
+        "update": 60,
+        "success": 0.562,
+        "reward": 0.477,
+        "overlap": 0.224,
+        "msgs_per_team": 11.34,
+        "elapsed_s": 80.4
+      }
+    ]
+  },
+  "scaling_eval": {
+    "solo_best_of_n": {
+      "1": {
+        "success": 0.25,
+        "overlap": 0.0,
+        "msgs_per_team": 0.0,
+        "token_efficiency": 0.282
+      },
+      "2": {
+        "success": 0.25,
+        "overlap": 0.494,
+        "msgs_per_team": 0.0,
+        "token_efficiency": 0.283
+      },
+      "4": {
+        "success": 0.25,
+        "overlap": 0.745,
+        "msgs_per_team": 0.0,
+        "token_efficiency": 0.284
+      },
+      "6": {
+        "success": 0.25,
+        "overlap": 0.829,
+        "msgs_per_team": 0.0,
+        "token_efficiency": 0.284
+      },
+      "8": {
+        "success": 0.25,
+        "overlap": 0.872,
+        "msgs_per_team": 0.0,
+        "token_efficiency": 0.284
+      }
+    },
+    "s3_individual": {
+      "1": {
+        "success": 0.111,
+        "overlap": 0.0,
+        "msgs_per_team": 11.17,
+        "token_efficiency": 0.119
+      },
+      "2": {
+        "success": 0.111,
+        "overlap": 0.055,
+        "msgs_per_team": 17.53,
+        "token_efficiency": 0.115
+      },
+      "4": {
+        "success": 0.361,
+        "overlap": 0.175,
+        "msgs_per_team": 20.86,
+        "token_efficiency": 0.428
+      },
+      "6": {
+        "success": 0.583,
+        "overlap": 0.256,
+        "msgs_per_team": 23.92,
+        "token_efficiency": 0.71
+      },
+      "8": {
+        "success": 0.333,
+        "overlap": 0.371,
+        "msgs_per_team": 28.81,
+        "token_efficiency": 0.372
+      }
+    },
+    "s3_cooperative": {
+      "1": {
+        "success": 0.194,
+        "overlap": 0.0,
+        "msgs_per_team": 6.03,
+        "token_efficiency": 0.21
+      },
+      "2": {
+        "success": 0.222,
+        "overlap": 0.116,
+        "msgs_per_team": 9.53,
+        "token_efficiency": 0.253
+      },
+      "4": {
+        "success": 0.361,
+        "overlap": 0.237,
+        "msgs_per_team": 13.67,
+        "token_efficiency": 0.452
+      },
+      "6": {
+        "success": 0.333,
+        "overlap": 0.326,
+        "msgs_per_team": 17.19,
+        "token_efficiency": 0.403
+      },
+      "8": {
+        "success": 0.472,
+        "overlap": 0.394,
+        "msgs_per_team": 17.42,
+        "token_efficiency": 0.646
+      }
+    },
+    "gokul_hybrid": {
+      "1": {
+        "success": 0.167,
+        "overlap": 0.0,
+        "msgs_per_team": 4.67,
+        "token_efficiency": 0.18
+      },
+      "2": {
+        "success": 0.333,
+        "overlap": 0.076,
+        "msgs_per_team": 7.42,
+        "token_efficiency": 0.402
+      },
+      "4": {
+        "success": 0.5,
+        "overlap": 0.259,
+        "msgs_per_team": 11.33,
+        "token_efficiency": 0.647
+      },
+      "6": {
+        "success": 0.444,
+        "overlap": 0.313,
+        "msgs_per_team": 15.75,
+        "token_efficiency": 0.531
+      },
+      "8": {
+        "success": 0.583,
+        "overlap": 0.407,
+        "msgs_per_team": 15.81,
+        "token_efficiency": 0.817
+      }
+    }
+  },
+  "exit_door_equity_n4": {
+    "solo_best_of_n": {
+      "door_1": 0.75,
+      "door_2": 0.0,
+      "door_3": 0.0
+    },
+    "s3_individual": {
+      "door_1": 0.25,
+      "door_2": 0.462,
+      "door_3": 0.364
+    },
+    "s3_cooperative": {
+      "door_1": 0.417,
+      "door_2": 0.462,
+      "door_3": 0.182
+    },
+    "gokul_hybrid": {
+      "door_1": 0.5,
+      "door_2": 0.308,
+      "door_3": 0.727
+    }
+  }
+}

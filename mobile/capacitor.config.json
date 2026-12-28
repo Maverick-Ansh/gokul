@@ -1,0 +1,13 @@
+{
+  "appId": "com.ansh.gokul",
+  "appName": "Gokul",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#060a14",
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

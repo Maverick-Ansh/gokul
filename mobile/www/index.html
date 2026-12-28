@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-paper="night">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#060a14" />
+  <title>Gokul</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.dataset.paper = localStorage.gokul_m_paper || "night";</script>
+</head>
+<body>
+  <div class="app">
+    <!-- Top Header -->
+    <header class="hdr">
+      <div class="hdr-left">
+        <span class="dot"></span>
+        <span class="brand">Gokul</span>
+        <span class="hdr-sub" id="hdrSub">Sequential Replay</span>
+      </div>
+      <div class="hdr-right">
+        <button class="hdr-btn" id="btnPaper" title="Switch paper">Night</button>
+        <button class="hdr-btn accent" id="btnSyncHf" title="Sync from Hugging Face">↻ HF</button>
+      </div>
+    </header>
+
+    <!-- ================================================================
+         TAB 1: TIMELINE (Sequential Time-Step Replay & Time-Travel)
+         ================================================================ -->
+    <main class="screen active" id="scr-timeline">
+      <!-- Active Run Banner + Filter Pills -->
+      <div class="run-bar">
+        <div class="run-bar-top">
+          <div class="run-title" id="runTitle">Loading runs…</div>
+          <span class="run-badge" id="runBadge">—</span>
+        </div>
+        <div class="filter-row">
+          <button class="f-pill on" data-f="all">All</button>
+          <button class="f-pill" data-f="comms">Comms</button>
+          <button class="f-pill" data-f="wm">World Model</button>
+          <button class="f-pill" data-f="turn">Turns</button>
+          <button class="f-pill right-pill" id="btnJumpMsg">Next Msg →</button>
+          <button class="f-pill right-pill" id="btnJumpWm">Next WM →</button>
+        </div>
+      </div>
+
+      <!-- At Time Step t: All Agents & WMs Snapshot Strip -->
+      <div class="snapshot-strip" id="snapshotStrip"></div>
+
+      <!-- Sequential Chronological Feed (Step 1 -> Current Step t) -->
+      <div class="feed" id="feed"></div>
+
+      <!-- Bottom Time-Travel & Jump-Ahead Dock -->
+      <div class="time-dock">
+        <div class="scrubber-row">
+          <span class="mono-sm" id="timeCur">00:00</span>
+          <div class="track-wrap">
+            <div class="ticks" id="reelTicks"></div>
+            <input type="range" id="scrubber" min="0" max="0" value="0" step="1" aria-label="Time step" />
+          </div>
+          <span class="mono-sm" id="stepReadout">0 / 0</span>
+        </div>
+        <div class="ctrl-row">
+          <button class="c-btn" id="btnBack5">−5</button>
+          <button class="c-btn" id="btnPrev">◀</button>
+          <button class="c-btn play" id="btnPlay">Play</button>
+          <button class="c-btn" id="btnNext">▶</button>
+          <button class="c-btn" id="btnFwd5">+5</button>
+          <button class="c-btn" id="btnEnd">End</button>
+          <button class="c-btn speed" id="btnSpeed">1×</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================================================================
+         TAB 2: RUNS (Saved T4 Runs + HF Cloud + Give Work to T4 Swarm)
+         ================================================================ -->
+    <main class="screen" id="scr-runs">
+      <div class="pad-scroll">
+        <!-- Talk / Dispatch Live Task to Tesla T4 Swarm -->
+        <section class="sec-block">
+          <div class="sec-head">
+            <h2>Give Work to Swarm (Tesla T4)</h2>
+            <span class="mono-sm" id="t4Dot">checking…</span>
+          </div>
+          <textarea id="liveTask" rows="2" placeholder="Ask Qwen3-0.6B swarm to work on something or test s³…"></textarea>
+          <div class="live-controls">
+            <select id="liveMode">
+              <option value="s3_agg">s³ Info Aggregation (4 Agents)</option>
+              <option value="swarm">Open Swarm Work (2 Agents)</option>
+            </select>
+            <button class="main-btn" id="btnDispatch">Run on T4</button>
+          </div>
+          <div class="mono-sm" id="dispatchStatus"></div>
+        </section>
+
+        <!-- Saved & Cloud Runs List -->
+        <section class="sec-block">
+          <div class="sec-head">
+            <h2>Saved Runs &amp; Replays</h2>
+            <span class="mono-sm" id="runsCount">0 runs</span>
+          </div>
+          <div id="runsList" class="runs-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================================================================
+         TAB 3: PAPERS & SETTINGS (Real T4 Benchmarks + HF/T4 Config)
+         ================================================================ -->
+    <main class="screen" id="scr-papers">
+      <div class="pad-scroll">
+        <div id="papersContent"></div>
+
+        <section class="sec-block">
+          <div class="sec-head"><h2>Cloud &amp; T4 Connection</h2></div>
+          <label class="field-lbl">Hugging Face Dataset Repo</label>
+          <input type="text" class="field-inp" id="inpHfRepo" value="AnshVivek/gokul-sanctuary" />
+          <label class="field-lbl">Live Colab T4 Engine URL</label>
+          <input type="text" class="field-inp" id="inpT4Url" placeholder="https://....gradio.live" />
+          <div class="live-controls" style="margin-top:10px;">
+            <button class="hdr-btn" id="btnSaveCfg">Save Settings</button>
+            <button class="main-btn" id="btnPullHfNow">Sync HF Now</button>
+          </div>
+          <p class="mono-sm" id="cfgStatus" style="margin-top:8px;"></p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="tabbar" role="tablist">
+      <button class="tab on" data-tab="timeline">Timeline</button>
+      <button class="tab" data-tab="runs">Runs</button>
+      <button class="tab" data-tab="papers">Papers</button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <!-- Bundled real Tesla T4 runs & metrics (offline-ready inside APK!) -->
+  <script src="bundled_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

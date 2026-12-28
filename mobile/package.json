@@ -1,0 +1,16 @@
+{
+  "name": "gokul-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gokul — Multi-Agent Swarm & LR-JEPA World Model Observatory (Android APK)",
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gokul</string>
+    <string name="title_activity_main">Gokul</string>
+    <string name="package_name">com.ansh.gokul</string>
+    <string name="custom_url_scheme">com.ansh.gokul</string>
+</resources>
